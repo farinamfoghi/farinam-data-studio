@@ -14,7 +14,7 @@
 
 - محیط مستقل Python با Pandas، NumPy، Plotly، Matplotlib، Seaborn، SciPy، scikit-learn، Statsmodels و کتابخانه‌های لازم برای اجرای نوت‌بوک.
 - افزونه‌های Python، Pylance، Jupyter و Ruff، به‌همراه Notebook Pandas Assist، قالب‌ها، راهنمای کم‌رنگ پارامترها و فرمت‌بندی سلول با Shift+Enter.
-- پیشنهاد کلیدهای Plotly مثل `title_text`، `font_family` و `marker_line_color`. پس از هر ویرگول، گزینه‌هایی که هنوز استفاده نشده‌اند قابل‌انتخاب می‌مانند.
+- پیشنهاد کلیدهای Plotly مثل `title_text`، `font_family` و `marker_line_color`. گزینه‌ها به همان دستور و نوع نمودار محدود می‌شوند. بعد از هر ویرگول، منو فقط گزینه‌های باقی‌مانده را می‌آورد. راهنمای کم‌رنگ فقط کنار نشانگر در جای خالی پارامتر دیده می‌شود و پس از اجرای سلول، تا ویرایش دوباره ظاهر نمی‌شود.
 - کرنل **Python (Farinam Data Studio)**. برای پیشنهاد نام واقعی ستون‌ها در نوت‌بوک، این کرنل را انتخاب و سلول سازندهٔ DataFrame را اجرا کن.
 - ظاهر Noctis Obscuro و آیکن‌ها. اگر JetBrains Mono یا Vazirmatn روی دستگاه نباشد، VS Code از فونت جایگزین استفاده می‌کند.
 
