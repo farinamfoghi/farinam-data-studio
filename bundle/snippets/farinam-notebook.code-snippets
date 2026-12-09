@@ -1,0 +1,58 @@
+{
+    "Pandas table preview": {
+        "scope": "python",
+        "prefix": "pdtable",
+        "body": [
+            "from IPython.display import display",
+            "",
+            "display(",
+            "    ${1:df}.head(${2:12}).style.format(precision=2, thousands=\",\", na_rep=\"—\")",
+            "    .set_table_styles([",
+            "        {\"selector\": \"td\", \"props\": [(\"padding\", \"6px 10px\"), (\"font-variant-numeric\", \"tabular-nums\")]},",
+            "        {\"selector\": \"th\", \"props\": [(\"background-color\", \"#263449\"), (\"color\", \"#edf0f4\"), (\"padding\", \"8px 10px\")]},",
+            "        {\"selector\": \"tbody tr:nth-child(even)\", \"props\": [(\"background-color\", \"rgba(127, 148, 180, 0.13)\")]},",
+            "    ])",
+            ")",
+            "$0"
+        ],
+        "description": "Preview a few rows as a readable table. Pick a DataFrame and row count."
+    },
+    "Persian exercise": {
+        "scope": "markdown",
+        "prefix": "mdexercise",
+        "body": [
+            "## ${1:صورت تمرین}",
+            "",
+            "<div dir=\"rtl\" lang=\"fa\">",
+            "",
+            "**ورودی:** ${2:داده‌ای که داریم}",
+            "",
+            "**هدف:** ${3:چیزی که باید پیدا کنیم}",
+            "",
+            "**راهنما:** ${4:یک سرنخ کوتاه}",
+            "",
+            "</div>",
+            "",
+            "$0"
+        ],
+        "description": "Right-to-left Persian exercise brief, with a Markdown heading for Outline."
+    },
+    "Persian findings": {
+        "scope": "markdown",
+        "prefix": "mdresult",
+        "body": [
+            "## ${1:نتیجه}",
+            "",
+            "<div dir=\"rtl\" lang=\"fa\">",
+            "",
+            "**یافته:** ${2:عدد یا نتیجهٔ اصلی}",
+            "",
+            "**تفسیر:** ${3:این نتیجه چه معنایی دارد؟}",
+            "",
+            "</div>",
+            "",
+            "$0"
+        ],
+        "description": "Two prompt lines for an RTL Persian notebook finding."
+    }
+}

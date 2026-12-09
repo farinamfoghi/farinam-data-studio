@@ -1,0 +1,361 @@
+{
+  "editor.quickSuggestions": {
+    "other": "on",
+    "comments": "off",
+    "strings": "on"
+  },
+  "editor.quickSuggestionsDelay": 100,
+  "editor.suggestOnTriggerCharacters": true,
+  "editor.acceptSuggestionOnEnter": "smart",
+  "editor.acceptSuggestionOnCommitCharacter": false,
+  "editor.tabCompletion": "onlySnippets",
+  "editor.suggestSelection": "recentlyUsedByPrefix",
+  "editor.suggest.localityBonus": true,
+  "editor.wordBasedSuggestions": "matchingDocuments",
+  "editor.suggest.preview": false,
+  "editor.snippetSuggestions": "top",
+  "editor.suggest.showFunctions": true,
+  "editor.suggest.showMethods": true,
+  "editor.suggest.showVariables": true,
+  "editor.suggest.showWords": false,
+  "editor.suggest.showSnippets": true,
+  "editor.suggest.showProperties": true,
+  "editor.suggest.showFields": true,
+  "editor.suggest.showClasses": true,
+  "editor.suggest.showModules": true,
+  "editor.suggest.showKeywords": true,
+  "editor.autoClosingBrackets": "always",
+  "editor.autoClosingQuotes": "always",
+  "editor.autoSurround": "languageDefined",
+  "editor.autoIndent": "full",
+  "editor.parameterHints.enabled": true,
+  "editor.inlayHints.enabled": "on",
+  "editor.hover.enabled": "on",
+  "editor.bracketPairColorization.enabled": true,
+  "editor.guides.bracketPairs": "active",
+  "editor.guides.bracketPairsHorizontal": "active",
+  "editor.guides.highlightActiveBracketPair": true,
+  "editor.guides.indentation": true,
+  "editor.guides.highlightActiveIndentation": true,
+  "editor.fontFamily": "'JetBrains Mono', Menlo, Vazirmatn, monospace",
+  "editor.fontSize": 14,
+  "editor.fontWeight": "500",
+  "editor.fontLigatures": false,
+  "editor.lineHeight": 22,
+  "editor.letterSpacing": 0,
+  "editor.renderWhitespace": "selection",
+  "editor.rulers": [],
+  "editor.smoothScrolling": true,
+  "workbench.colorTheme": "Noctis Obscuro",
+  "workbench.iconTheme": "material-icon-theme",
+  "editor.tokenColorCustomizations": {
+    "[Noctis Obscuro]": {
+      "textMateRules": [
+        {
+          "scope": [
+            "constant.numeric",
+            "constant.language"
+          ],
+          "settings": {
+            "foreground": "#9D8CFF"
+          }
+        },
+        {
+          "scope": [
+            "source.python keyword",
+            "source.python storage.type",
+            "source.python storage.modifier"
+          ],
+          "settings": {
+            "foreground": "#C7A6FF"
+          }
+        },
+        {
+          "scope": [
+            "source.python string",
+            "source.python meta.fstring string"
+          ],
+          "settings": {
+            "foreground": "#9BD7A4"
+          }
+        },
+        {
+          "scope": [
+            "source.python constant.numeric"
+          ],
+          "settings": {
+            "foreground": "#FFBD86"
+          }
+        },
+        {
+          "scope": [
+            "source.python constant.language"
+          ],
+          "settings": {
+            "foreground": "#FFAA9C"
+          }
+        },
+        {
+          "scope": [
+            "source.python entity.name.function",
+            "source.python support.function"
+          ],
+          "settings": {
+            "foreground": "#8DCBFF"
+          }
+        },
+        {
+          "scope": [
+            "source.python comment"
+          ],
+          "settings": {
+            "foreground": "#95A5BA"
+          }
+        }
+      ]
+    }
+  },
+  "workbench.colorCustomizations": {
+    "editorInlayHint.parameterForeground": "#8592A4",
+    "editorInlayHint.parameterBackground": "#00000000",
+    "editorBracketHighlight.foreground1": "#698cd6",
+    "editorBracketHighlight.foreground2": "#68b3de",
+    "editorBracketHighlight.foreground3": "#9a7ecc",
+    "editorBracketHighlight.foreground4": "#25aac2",
+    "editorBracketHighlight.foreground5": "#80a856",
+    "editorBracketHighlight.foreground6": "#c49a5a",
+    "editorBracketHighlight.unexpectedBracket.foreground": "#db4b4b",
+    "foreground": "#F8FAFC",
+    "descriptionForeground": "#E5E7EB",
+    "disabledForeground": "#AEB7C4",
+    "editor.foreground": "#EDF0F4",
+    "editorLineNumber.foreground": "#8794A7",
+    "editorLineNumber.activeForeground": "#EEF1F5",
+    "editorCursor.foreground": "#F3F4F6",
+    "editorWhitespace.foreground": "#6B7280",
+    "editorSuggestWidget.foreground": "#F8FAFC",
+    "editorHoverWidget.foreground": "#F8FAFC",
+    "input.foreground": "#FFFFFF",
+    "quickInput.foreground": "#F8FAFC",
+    "list.activeSelectionForeground": "#FFFFFF",
+    "list.inactiveSelectionForeground": "#F8FAFC",
+    "sideBar.foreground": "#F1F5F9",
+    "activityBar.foreground": "#FFFFFF",
+    "activityBar.inactiveForeground": "#BFC7D2",
+    "tab.activeForeground": "#FFFFFF",
+    "tab.inactiveForeground": "#C9D1DC",
+    "breadcrumb.foreground": "#D5DBE5",
+    "breadcrumb.focusForeground": "#FFFFFF",
+    "statusBar.foreground": "#F8FAFC",
+    "terminal.foreground": "#F8FAFC",
+    "contrastBorder": "#273752",
+    "editorGroup.border": "#273752",
+    "sideBar.border": "#2A3547",
+    "panel.border": "#2A3547",
+    "tab.border": "#263244",
+    "tab.activeBorderTop": "#81B5FF",
+    "input.border": "#344764",
+    "editorWidget.border": "#344764",
+    "dropdown.border": "#344764",
+    "notebook.cellStatusBarItemHoverBackground": "#07101F",
+    "editor.background": "#0B0E14",
+    "editor.lineHighlightBackground": "#131923",
+    "editorGroupHeader.tabsBackground": "#0F141D",
+    "tab.inactiveBackground": "#111620",
+    "tab.activeBackground": "#181F2C",
+    "sideBar.background": "#10151E",
+    "activityBar.background": "#0A0D13",
+    "titleBar.activeBackground": "#0D1119",
+    "titleBar.inactiveBackground": "#010207",
+    "statusBar.background": "#101722",
+    "panel.background": "#0F141D",
+    "editorWidget.background": "#03060C",
+    "input.background": "#03060C",
+    "quickInput.background": "#010309",
+    "dropdown.background": "#02050B",
+    "breadcrumb.background": "#010309",
+    "commandCenter.background": "#02050B",
+    "list.hoverBackground": "#040812",
+    "list.inactiveSelectionBackground": "#03060C",
+    "list.activeSelectionBackground": "#07101F",
+    "editorIndentGuide.background1": "#344055",
+    "editorIndentGuide.activeBackground1": "#667990",
+    "editorRuler.foreground": "#18233A",
+    "focusBorder": "#00D4FF",
+    "notebook.editorBackground": "#0B0E14",
+    "notebook.cellEditorBackground": "#111722",
+    "notebook.outputContainerBackgroundColor": "#0D131D",
+    "notebook.focusedCellBorder": "#81B5FF",
+    "notebook.selectedCellBorder": "#526784",
+    "notebook.cellBorderColor": "#37465B",
+    "notebook.selectedCellBackground": "#02050B",
+    "editorError.foreground": "#F7768E",
+    "editorWarning.foreground": "#E0AF68",
+    "editor.selectionBackground": "#263956",
+    "editorSuggestWidget.background": "#141B26",
+    "editorSuggestWidget.border": "#36465C",
+    "editorSuggestWidget.selectedBackground": "#253651",
+    "editorSuggestWidget.highlightForeground": "#A6CFFF",
+    "editorHoverWidget.background": "#141B26",
+    "editorHoverWidget.border": "#36465C",
+    "activityBar.border": "#273244",
+    "statusBar.border": "#2A3547",
+    "notebook.focusedEditorBorder": "#81B5FF",
+    "notebook.inactiveFocusedCellBorder": "#435774",
+    "notebook.cellInsertionIndicator": "#81B5FF",
+    "notebook.cellToolbarSeparator": "#3A4B61",
+    "notebook.outputContainerBorderColor": "#29374B"
+  },
+  "editor.inlineSuggest.enabled": false,
+  "editor.inlineSuggest.showToolbar": "onHover",
+  "editor.inlineSuggest.minShowDelay": 150,
+  "python.languageServer": "Pylance",
+  "python.analysis.languageServerMode": "default",
+  "python.analysis.indexing": true,
+  "python.analysis.autoSearchPaths": true,
+  "python.analysis.autoImportCompletions": true,
+  "python.analysis.useLibraryCodeForTypes": true,
+  "python.analysis.completeFunctionParens": true,
+  "python.analysis.typeCheckingMode": "basic",
+  "python.analysis.inlayHints.functionReturnTypes": false,
+  "python.analysis.packageIndexDepths": [
+    {
+      "name": "pandas",
+      "depth": 3,
+      "includeAllSymbols": true
+    },
+    {
+      "name": "numpy",
+      "depth": 2,
+      "includeAllSymbols": true
+    },
+    {
+      "name": "sklearn",
+      "depth": 2,
+      "includeAllSymbols": true
+    },
+    {
+      "name": "matplotlib",
+      "depth": 0,
+      "includeAllSymbols": false
+    },
+    {
+      "name": "seaborn",
+      "depth": 2,
+      "includeAllSymbols": false
+    },
+    {
+      "name": "scipy",
+      "depth": 2,
+      "includeAllSymbols": false
+    },
+    {
+      "name": "plotly",
+      "depth": 3,
+      "includeAllSymbols": false
+    },
+    {
+      "name": "statsmodels",
+      "depth": 2,
+      "includeAllSymbols": false
+    },
+    {
+      "name": "openpyxl",
+      "depth": 2,
+      "includeAllSymbols": false
+    }
+  ],
+  "jupyter.enableKernelCompletions": true,
+  "notebook.editorOptionsCustomizations": {
+    "editor.folding": true,
+    "editor.showFoldingControls": "mouseover",
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true,
+    "editor.detectIndentation": false,
+    "editor.autoIndent": "full",
+    "editor.quickSuggestions": {
+      "other": "on",
+      "comments": "off",
+      "strings": "on"
+    },
+    "editor.suggestOnTriggerCharacters": true,
+    "editor.wordBasedSuggestions": "off",
+    "editor.snippetSuggestions": "bottom",
+    "editor.suggestSelection": "first",
+    "editor.inlineSuggest.enabled": false
+  },
+  "notebook.formatOnSave.enabled": true,
+  "notebook.formatOnCellExecution": true,
+  "notebook.defaultFormatter": "charliermarsh.ruff",
+  "notebook.showFoldingControls": "always",
+  "notebook.lineNumbers": "on",
+  "notebook.output.wordWrap": true,
+  "notebook.output.fontSize": 13,
+  "notebook.output.lineHeight": 20,
+  "notebook.outline.showCodeCells": true,
+  "[python]": {
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true,
+    "editor.detectIndentation": false,
+    "editor.autoIndent": "full",
+    "editor.quickSuggestions": {
+      "other": "on",
+      "comments": "off",
+      "strings": "on"
+    },
+    "editor.suggestOnTriggerCharacters": true,
+    "editor.wordBasedSuggestions": "off",
+    "editor.snippetSuggestions": "top",
+    "editor.suggestSelection": "first",
+    "editor.inlineSuggest.enabled": false,
+    "editor.defaultFormatter": "charliermarsh.ruff",
+    "editor.formatOnSave": true
+  },
+  "pythonIndent.useTabOnHangingIndent": true,
+  "pythonIndent.trimLinesWithOnlyWhitespace": true,
+  "pythonIndent.keepHangingBracketOnLine": false,
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 1000,
+  "editor.accessibilitySupport": "off",
+  "ruff.lineLength": 60,
+  "ruff.lint.ignore": [
+    "C417"
+  ],
+  "editor.semanticTokenColorCustomizations": {
+    "[Noctis Obscuro]": {
+      "rules": {
+        "parameter:python": "#EBCB92",
+        "function:python": "#8DCBFF",
+        "method:python": "#8DCBFF",
+        "class:python": "#72D4C9",
+        "variable:python": "#EDF0F4",
+        "property:python": "#AEC9E7"
+      }
+    }
+  },
+  "editor.minimap.enabled": false,
+  "editor.stickyScroll.enabled": true,
+  "workbench.editor.highlightModifiedTabs": true,
+  "notebook.stickyScroll.enabled": true,
+  "notebook.output.fontFamily": "'JetBrains Mono', Menlo, monospace",
+  "notebook.output.scrolling": true,
+  "notebook.markup.fontFamily": "Vazirmatn, -apple-system, BlinkMacSystemFont, sans-serif",
+  "notebook.markup.fontSize": 15,
+  "notebook.outline.showMarkdownHeadersOnly": true,
+  "workbench.editorAssociations": {
+    "*.ipynb": "jupyter-notebook"
+  },
+  "[markdown]": {
+    "editor.wordWrap": "on"
+  },
+  "workbench.startupEditor": "none",
+  "workbench.secondarySideBar.defaultVisibility": "hidden",
+  "editor.hover.delay": 400,
+  "python.analysis.inlayHints.callArgumentNames": "off",
+  "python.analysis.inlayHints.variableTypes": false,
+  "github.copilot.enable": {
+    "*": false
+  },
+  "github.copilot.nextEditSuggestions.enabled": false,
+  "errorLens.messageEnabled": false
+}

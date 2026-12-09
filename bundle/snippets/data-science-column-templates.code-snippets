@@ -1,0 +1,76 @@
+{
+    "pdloc": {
+        "scope": "python",
+        "prefix": "pdloc",
+        "description": "انتخاب ردیف و نام ستون با loc",
+        "body": [
+            "${1:df}.loc[${2::}, [${3:\"column\"}]]$0"
+        ]
+    },
+    "pdiloc": {
+        "scope": "python",
+        "prefix": "pdiloc",
+        "description": "انتخاب ردیف و ستون با شمارهٔ موقعیت",
+        "body": [
+            "${1:df}.iloc[${2::5}, ${3::2}]$0"
+        ]
+    },
+    "pdfilter": {
+        "scope": "python",
+        "prefix": "pdfilter",
+        "description": "فیلتر ردیف‌ها با یک شرط",
+        "body": [
+            "${1:df}[${1:df}[\"${2:column}\"] ${3:>} ${4:0}]$0"
+        ]
+    },
+    "pdquery": {
+        "scope": "python",
+        "prefix": "pdquery",
+        "description": "فیلتر با عبارت query",
+        "body": [
+            "${1:df}.query(\"${2:column > 0}\")$0"
+        ]
+    },
+    "pdconcat": {
+        "scope": "python",
+        "prefix": "pdconcat",
+        "description": "چسباندن جدول‌ها با محور مشخص",
+        "body": [
+            "pd.concat([${1:first}, ${2:second}], axis=${3:0}, ignore_index=${4:True})$0"
+        ]
+    },
+    "pdrename": {
+        "scope": "python",
+        "prefix": "pdrename",
+        "description": "تغییر نام ستون با نگاشت نام قدیم به جدید",
+        "body": [
+            "${1:df}.rename(columns={\"${2:old}\": \"${3:new}\"})$0"
+        ]
+    },
+    "pddropcols": {
+        "scope": "python",
+        "prefix": "pddropcols",
+        "description": "کنار گذاشتن یک یا چند ستون",
+        "body": [
+            "${1:df}.drop(columns=[\"${2:column}\"])$0"
+        ]
+    },
+    "pdapply": {
+        "scope": "python",
+        "prefix": "pdapply",
+        "description": "اعمال یک تابع به مقدارهای یک ستون",
+        "body": [
+            "${1:df}[\"${2:column}\"].apply(lambda ${3:value}: ${4:value})$0"
+        ]
+    },
+    "statmean": {
+        "scope": "python",
+        "prefix": "statmean",
+        "description": "میانگین و میانه با کتابخانهٔ استاندارد Python",
+        "body": [
+            "from statistics import mean, median",
+            "",
+            "mean(${1:values}), median(${1:values})$0"
+        ]
+    }
+}

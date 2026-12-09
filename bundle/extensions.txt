@@ -1,0 +1,7 @@
+ms-python.python
+ms-python.vscode-pylance
+ms-toolsai.jupyter
+charliermarsh.ruff
+kevinrose.vsc-python-indent
+liviuschera.noctis
+pkief.material-icon-theme

@@ -1,0 +1,12 @@
+[
+    {
+        "key": "shift+enter",
+        "command": "notebook.cell.executeAndSelectBelow",
+        "when": "editorTextFocus && inputFocus && notebookEditorFocused && !interactiveEditorFocused && notebookCellType == 'code' && editorLangId == 'python' && notebookEditable && !editorReadonly && activeEditor == 'workbench.editor.notebook'"
+    },
+    {
+        "key": "shift+enter",
+        "command": "farinamNotebook.formatAndRunCell",
+        "when": "farinamNotebook.readabilityReady && isWorkspaceTrusted && editorTextFocus && inputFocus && notebookEditorFocused && !interactiveEditorFocused && notebookCellType == 'code' && editorLangId == 'python' && notebookEditable && !editorReadonly && activeEditor == 'workbench.editor.notebook'"
+    }
+]
