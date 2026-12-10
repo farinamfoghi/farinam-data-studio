@@ -140,6 +140,8 @@ def _contains(parent, child):
 
 def _named_columns(node, namespace, frame_type):
     # Do not evaluate user expressions or access a subclass's custom properties.
+    while isinstance(node, ast.Call) and isinstance(node.func, ast.Attribute) and node.func.attr in {"head", "tail"}:
+        node = node.func.value
     if isinstance(node, ast.Call) and isinstance(node.func, ast.Attribute):
         if node.func.attr == "groupby":
             node = node.func.value
