@@ -59,6 +59,22 @@ _PLOTLY_COLUMNS = frozenset({
 })
 
 
+_SEABORN_CHARTS = frozenset({
+    "scatterplot", "lineplot", "relplot", "histplot", "kdeplot", "ecdfplot", "displot",
+    "rugplot", "barplot", "countplot", "boxplot", "violinplot", "boxenplot", "stripplot",
+    "swarmplot", "pointplot", "catplot", "regplot", "lmplot", "residplot",
+    "jointplot", "pairplot", "FacetGrid", "PairGrid", "JointGrid",
+})
+_SEABORN_COLUMNS = frozenset({
+    "x", "y", "hue", "size", "style", "row", "col", "weights", "units", "vars", "x_vars", "y_vars",
+})
+_MATPLOTLIB_COLUMNS = {
+    "plot": ({"x", "y"}, 2), "scatter": ({"x", "y", "s", "c"}, 2),
+    "bar": ({"x", "height", "width", "bottom"}, 2), "barh": ({"y", "width", "height", "left"}, 2),
+    "hist": ({"x", "weights"}, 1), "step": ({"x", "y"}, 2), "fill_between": ({"x", "y1", "y2"}, 3),
+}
+
+
 def _tokens(text):
     stream = tokenize.generate_tokens(io.StringIO(text).readline)
     try:
@@ -67,7 +83,7 @@ def _tokens(text):
         return
 
 
-def _probe(source):
+def _probe(source, following=""):
     """Replace the open string with a marker and close incomplete delimiters."""
     lines = source.splitlines(keepends=True)
     offsets = [0]
@@ -93,6 +109,14 @@ def _probe(source):
                 fragment = source[start + 1:]
                 prefix = source[statement_start:start] + repr(_MARKER)
                 suffix = "".join(reversed(stack))
+                if following:
+                    quote_end = re.match(r"(?:[^" + re.escape(quote) + r"\\\n]|\\.)*" + re.escape(quote), following)
+                    if quote_end:
+                        try:
+                            actual = ast.parse(textwrap.dedent(prefix + following[quote_end.end():]).lstrip())
+                            return actual, fragment, quote
+                        except SyntaxError:
+                            pass
                 # Prefer a dictionary key or the first element of a tuple when only its opener exists.
                 if stack and stack[-1] == "}":
                     variants = (": None", "")
@@ -196,33 +220,54 @@ def _method_columns(node, cursor, namespace, frame_type):
     return [name for name in left if name in shared], False
 
 
-def _plotly_columns(node, cursor, namespace, frame_type):
+def _chart_columns(node, cursor, namespace, frame_type):
     express = sys.modules.get("plotly.express")
-    if express is None:
-        return None
+    seaborn = sys.modules.get("seaborn")
+    pyplot = sys.modules.get("matplotlib.pyplot")
+    axes = sys.modules.get("matplotlib.axes")
+    module = None
     if isinstance(node.func, ast.Name):
         function = namespace.get(node.func.id)
-        is_chart = any(function is vars(express).get(name) for name in _PLOTLY_CHARTS
-                       if name in vars(express))
+        choices = ((express, _PLOTLY_CHARTS), (seaborn, _SEABORN_CHARTS),
+                   (pyplot, _MATPLOTLIB_COLUMNS))
+        for candidate, members in choices:
+            if candidate is None or function is None:
+                continue
+            name = next((name for name in sorted(members) if vars(candidate).get(name) is function), None)
+            if name:
+                module, method = candidate, name
+                break
     elif isinstance(node.func, ast.Attribute):
         receiver = node.func.value
-        from_express = isinstance(receiver, ast.Name) and namespace.get(receiver.id) is express
-        from_plotly = (isinstance(receiver, ast.Attribute) and receiver.attr == "express"
-                       and isinstance(receiver.value, ast.Name)
-                       and namespace.get(receiver.value.id) is sys.modules.get("plotly"))
-        is_chart = node.func.attr in _PLOTLY_CHARTS and (from_express or from_plotly)
+        method = node.func.attr
+        if isinstance(receiver, ast.Name):
+            owner = namespace.get(receiver.id)
+            if owner is not None and any(owner is candidate for candidate in (express, seaborn, pyplot)):
+                module = owner
+            elif axes is not None and type(owner).__module__.startswith("matplotlib.") and issubclass(type(owner), axes.Axes):
+                module = pyplot
+        elif (express is not None and isinstance(receiver, ast.Attribute) and receiver.attr == "express"
+              and isinstance(receiver.value, ast.Name) and namespace.get(receiver.value.id) is sys.modules.get("plotly")):
+            module = express
+    if module is None:
+        return None
+
+    keywords = {kw.arg: kw.value for kw in node.keywords if kw.arg is not None}
+    if module is express and method in _PLOTLY_CHARTS:
+        keys, data = _PLOTLY_COLUMNS, "data_frame"
+    elif module is seaborn and method in _SEABORN_CHARTS:
+        keys, data = _SEABORN_COLUMNS, "data"
+    elif module is pyplot and method in _MATPLOTLIB_COLUMNS and "data" in keywords:
+        keys, positional = _MATPLOTLIB_COLUMNS[method]
+        if any(value is cursor for value in node.args[:positional]):
+            return _named_columns(keywords["data"], namespace, frame_type), False
+        data = "data"
     else:
         return None
-    if not is_chart:
-        return None
-    keywords = {kw.arg: kw.value for kw in node.keywords if kw.arg is not None}
-    for key in keywords.keys() & _PLOTLY_COLUMNS:
-        value = keywords[key]
-        fields = value.elts if isinstance(value, (ast.List, ast.Tuple)) else (
-            value.keys if isinstance(value, ast.Dict) else [value])
-        if any(field is cursor for field in fields):
-            frame = keywords.get("data_frame", node.args[0] if node.args else None)
-            return _named_columns(frame, namespace, frame_type), False
+    for key in keywords.keys() & keys:
+        if _field_is_cursor(keywords[key], cursor, mapping=key == "hover_data"):
+            return _named_columns(keywords.get(data, node.args[0] if node.args else None),
+                                  namespace, frame_type), False
     return None
 
 
@@ -242,9 +287,9 @@ def _context_columns(tree, namespace, frame_type):
                 receiver = receiver.value
             return _named_columns(receiver, namespace, frame_type), False
         if isinstance(node, ast.Call):
-            plotly = _plotly_columns(node, cursor, namespace, frame_type)
-            if plotly is not None:
-                return plotly
+            chart = _chart_columns(node, cursor, namespace, frame_type)
+            if chart is not None:
+                return chart
             return _method_columns(node, cursor, namespace, frame_type)
     return None
 
@@ -268,11 +313,11 @@ def _escape(text, quote):
             .replace("\n", "\\n").replace("\r", "\\r").replace("\t", "\\t"))
 
 
-def column_matches(source, namespace):
+def column_matches(source, namespace, following=""):
     pandas = sys.modules.get("pandas")
     if pandas is None or not source or len(source) > 40000:
         return None
-    probe = _probe(source)
+    probe = _probe(source, following)
     if probe is None:
         return None
     tree, fragment, quote = probe
@@ -329,11 +374,12 @@ def install(shell):
         lines = context.full_text.split("\n")
         prefix_lines = lines[:context.cursor_line]
         prefix = "\n".join([*prefix_lines, context.text_until_cursor])
-        result = column_matches(prefix, shell.user_ns)
+        following = lines[context.cursor_line][len(context.text_until_cursor):]
+        remainder = "\n".join([following, *lines[context.cursor_line + 1:]])
+        result = column_matches(prefix, shell.user_ns, remainder)
         if not result or not result[1]:
             return {"completions": []}
         fragment, names = result
-        following = lines[context.cursor_line][len(context.text_until_cursor):]
         if fragment.startswith("`") and following.startswith("`"):
             names = [name.removesuffix("`") for name in names]
         return {

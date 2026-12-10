@@ -82,9 +82,14 @@ def update_settings(path: Path, python: Path) -> None:
         except json.JSONDecodeError:
             print("Studio settings contain custom JSONC. Left unchanged; check python.analysis.autoImportCompletions.")
             return
-        if settings.get("python.analysis.autoImportCompletions") is False:
+        defaults = {
+            "python.analysis.autoImportCompletions": False,
+            "chat.disableAIFeatures": True,
+            "dataWrangler.startInEditModeForNotebookEntrypoints": False,
+        }
+        if all(settings.get(key) == value for key, value in defaults.items()):
             return
-        settings["python.analysis.autoImportCompletions"] = False
+        settings.update(defaults)
     write_json(path, settings)
 
 
