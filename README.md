@@ -1,5 +1,7 @@
 # Farinam Data Studio
 
+سازنده و صاحب حقوق بخش‌های اختصاصی پروژه **Farinam Foghi** است. شرایط استفاده و بازنشر در [فایل مجوز](LICENSE) آمده است.
+
 بستهٔ نصب VS Code برای کار با Python و Jupyter روی یک کامپیوتر تازه. آخرین بستهٔ ZIP از بخش [Releases](../../releases/latest) مخزن قابل دانلود است.
 
 ## نصب

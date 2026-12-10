@@ -179,6 +179,7 @@ def install(root: Path, code: Path) -> Path:
     subprocess.run(command + ["--install-extension", str(BUNDLE / "notebook-pandas-assist.vsix"), "--force"],
                    env=studio_env(root), check=True)
 
+    shutil.copyfile(HERE / "LICENSE", root / "Farinam Data Studio License.txt")
     launcher = write_launcher(root)
     write_json(root / "installation.json", {"code": str(code), "studio": 1})
     return launcher
@@ -202,7 +203,7 @@ def main() -> None:
     else:
         code = find_code(args.code)
         launcher = install(root, code)
-        print(f"Installed. To open Studio again, use: {launcher}", flush=True)
+        print(f"Farinam Data Studio by Farinam Foghi is installed. Open it again with {launcher}", flush=True)
     if not args.no_open:
         open_studio(root, code, args.target)
 
