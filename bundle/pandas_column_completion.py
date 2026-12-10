@@ -16,11 +16,32 @@ _COLUMN_KEYWORDS = {
     "groupby": {"by"},
     "drop": {"columns"},
     "dropna": {"subset"},
+    "drop_duplicates": {"subset"},
+    "duplicated": {"subset"},
     "rename": {"columns"},
     "merge": {"on", "left_on", "right_on"},
+    "merge_ordered": {"on", "left_on", "right_on", "left_by", "right_by"},
+    "merge_asof": {"on", "left_on", "right_on", "by", "left_by", "right_by"},
+    "join": {"on"},
     "query": {"expr"},
+    "eval": {"expr"},
+    "pivot": {"index", "columns", "values"},
+    "pivot_table": {"index", "columns", "values"},
+    "melt": {"id_vars", "value_vars"},
+    "set_index": {"keys"},
+    "filter": {"items"},
+    "explode": {"column"},
+    "nlargest": {"columns"},
+    "nsmallest": {"columns"},
+    "value_counts": {"subset"},
+    "reindex": {"columns"},
 }
-_POSITIONAL_COLUMNS = {"sort_values", "groupby", "query"}
+_POSITIONAL_COLUMNS = {
+    "sort_values": "by", "groupby": "by", "query": "expr", "eval": "expr",
+    "drop_duplicates": "subset", "duplicated": "subset", "melt": "id_vars",
+    "set_index": "keys", "filter": "items", "explode": "column", "value_counts": "subset",
+}
+_MODULE_TABLE_FUNCTIONS = {"merge", "merge_ordered", "merge_asof", "pivot", "pivot_table", "melt"}
 
 
 _PLOTLY_CHARTS = frozenset({
@@ -72,8 +93,14 @@ def _probe(source):
                 fragment = source[start + 1:]
                 prefix = source[statement_start:start] + repr(_MARKER)
                 suffix = "".join(reversed(stack))
-                # An incomplete dictionary key needs a placeholder value before its closing brace.
-                for middle in ("", ": None") if stack and stack[-1] == "}" else ("",):
+                # Prefer a dictionary key or the first element of a tuple when only its opener exists.
+                if stack and stack[-1] == "}":
+                    variants = (": None", "")
+                elif stack and stack[-1] == ")" and source[statement_start:start].rstrip().endswith("("):
+                    variants = (",", "")
+                else:
+                    variants = ("",)
+                for middle in variants:
                     try:
                         tree = ast.parse(textwrap.dedent(prefix + middle + suffix).lstrip())
                         return tree, fragment, quote
@@ -99,26 +126,69 @@ def _named_columns(node, namespace, frame_type):
     return None
 
 
+def _field_is_cursor(value, cursor, *, mapping=False):
+    if isinstance(value, ast.Dict):
+        return mapping and any(key is cursor for key in value.keys)
+    if isinstance(value, (ast.List, ast.Tuple)):
+        return any(item is cursor for item in value.elts)
+    return value is cursor
+
+
+def _module_pandas_call(node, namespace):
+    pandas = sys.modules.get("pandas")
+    if pandas is None:
+        return None
+    if isinstance(node.func, ast.Attribute):
+        receiver = node.func.value
+        if isinstance(receiver, ast.Name) and namespace.get(receiver.id) is pandas:
+            return node.func.attr
+    elif isinstance(node.func, ast.Name):
+        function = namespace.get(node.func.id)
+        return next((name for name in sorted(_MODULE_TABLE_FUNCTIONS)
+                     if function is vars(pandas).get(name) and function is not None), None)
+    return None
+
+
 def _method_columns(node, cursor, namespace, frame_type):
-    method = node.func.attr
+    module_method = _module_pandas_call(node, namespace)
+    if module_method is not None and module_method not in _MODULE_TABLE_FUNCTIONS:
+        return None
+    if module_method is None and not isinstance(node.func, ast.Attribute):
+        return None
+    method = module_method or node.func.attr
+    keywords = {kw.arg: kw.value for kw in node.keywords if kw.arg is not None}
+    is_merge = method in {"merge", "merge_ordered", "merge_asof"}
+    if module_method:
+        table = node.args[0] if node.args else keywords.get("left" if is_merge else "data")
+        positional = node.args[1:]
+    else:
+        table = node.func.value
+        positional = node.args
+
+    if method in {"agg", "aggregate"}:
+        mapping = positional[0] if positional else keywords.get("func")
+        selected = isinstance(mapping, ast.Dict) and _field_is_cursor(mapping, cursor, mapping=True)
+        selected = selected or any(isinstance(value, ast.Tuple) and value.elts and value.elts[0] is cursor
+                                   for key, value in keywords.items() if key != "func")
+        return (_named_columns(table, namespace, frame_type), False) if selected else None
     if method not in _COLUMN_KEYWORDS:
         return None
-    keywords = {kw.arg: kw.value for kw in node.keywords if kw.arg is not None}
-    target = next((kw for kw in _COLUMN_KEYWORDS[method]
-                   if kw in keywords and _contains(keywords[kw], cursor)), None)
-    if target is None and (method not in _POSITIONAL_COLUMNS or not node.args
-                           or not _contains(node.args[0], cursor)):
+    target = next((kw for kw in _COLUMN_KEYWORDS[method] if kw in keywords
+                   and _field_is_cursor(keywords[kw], cursor, mapping=method == "rename")), None)
+    if target is None and method in _POSITIONAL_COLUMNS and positional:
+        if _field_is_cursor(positional[0], cursor):
+            target = _POSITIONAL_COLUMNS[method]
+    if target is None and method in {"nlargest", "nsmallest"} and len(positional) > 1:
+        if _field_is_cursor(positional[1], cursor):
+            target = "columns"
+    if target is None:
         return None
-    if method == "rename":
-        mapping = keywords[target]
-        if not isinstance(mapping, ast.Dict) or not any(key is cursor for key in mapping.keys):
-            return None
-    left = _named_columns(node.func.value, namespace, frame_type)
-    if method != "merge" or target == "left_on":
-        return left, method == "query"
-    right_arg = node.args[0] if node.args else keywords.get("right")
+    left = _named_columns(table, namespace, frame_type)
+    if not is_merge or target in {"left_on", "left_by"}:
+        return left, method in {"query", "eval"}
+    right_arg = positional[0] if positional else keywords.get("right")
     right = _named_columns(right_arg, namespace, frame_type)
-    if target == "right_on":
+    if target in {"right_on", "right_by"}:
         return right, False
     if left is None or right is None:
         return None
@@ -175,9 +245,7 @@ def _context_columns(tree, namespace, frame_type):
             plotly = _plotly_columns(node, cursor, namespace, frame_type)
             if plotly is not None:
                 return plotly
-            if isinstance(node.func, ast.Attribute):
-                return _method_columns(node, cursor, namespace, frame_type)
-            return None
+            return _method_columns(node, cursor, namespace, frame_type)
     return None
 
 

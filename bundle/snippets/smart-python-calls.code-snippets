@@ -1,1327 +1,1327 @@
 {
     "call_pd_dataframe": {
         "scope": "python",
-        "prefix": "call_pd_dataframe",
+        "prefix": "",
         "body": "pd.DataFrame()$0",
         "description": "pd.DataFrame \u00b7 call"
     },
     "call_pd_series": {
         "scope": "python",
-        "prefix": "call_pd_series",
+        "prefix": "",
         "body": "pd.Series()$0",
         "description": "pd.Series \u00b7 call"
     },
     "call_pd_read_csv": {
         "scope": "python",
-        "prefix": "call_pd_read_csv",
+        "prefix": "",
         "body": "pd.read_csv(\"${1:file.csv}\")$0",
         "description": "pd.read_csv \u00b7 call"
     },
     "call_pd_read_excel": {
         "scope": "python",
-        "prefix": "call_pd_read_excel",
+        "prefix": "",
         "body": "pd.read_excel(\"${1:file.xlsx}\")$0",
         "description": "pd.read_excel \u00b7 call"
     },
     "call_pd_read_parquet": {
         "scope": "python",
-        "prefix": "call_pd_read_parquet",
+        "prefix": "",
         "body": "pd.read_parquet(\"${1:path}\")$0",
         "description": "pd.read_parquet \u00b7 call"
     },
     "call_pd_concat": {
         "scope": "python",
-        "prefix": "call_pd_concat",
+        "prefix": "",
         "body": "pd.concat(${1:objs})$0",
         "description": "pd.concat \u00b7 call"
     },
     "call_pd_merge": {
         "scope": "python",
-        "prefix": "call_pd_merge",
+        "prefix": "",
         "body": "pd.merge(${1:left}, ${2:right})$0",
         "description": "pd.merge \u00b7 call"
     },
     "call_pd_to_datetime": {
         "scope": "python",
-        "prefix": "call_pd_to_datetime",
+        "prefix": "",
         "body": "pd.to_datetime(${1:arg})$0",
         "description": "pd.to_datetime \u00b7 call"
     },
     "call_pd_to_numeric": {
         "scope": "python",
-        "prefix": "call_pd_to_numeric",
+        "prefix": "",
         "body": "pd.to_numeric(${1:arg})$0",
         "description": "pd.to_numeric \u00b7 call"
     },
     "call_pd_isna": {
         "scope": "python",
-        "prefix": "call_pd_isna",
+        "prefix": "",
         "body": "pd.isna(${1:obj})$0",
         "description": "pd.isna \u00b7 call"
     },
     "call_pd_notna": {
         "scope": "python",
-        "prefix": "call_pd_notna",
+        "prefix": "",
         "body": "pd.notna(${1:obj})$0",
         "description": "pd.notna \u00b7 call"
     },
     "call_pd_get_dummies": {
         "scope": "python",
-        "prefix": "call_pd_get_dummies",
+        "prefix": "",
         "body": "pd.get_dummies(${1:data})$0",
         "description": "pd.get_dummies \u00b7 call"
     },
     "call_pd_factorize": {
         "scope": "python",
-        "prefix": "call_pd_factorize",
+        "prefix": "",
         "body": "pd.factorize(${1:values})$0",
         "description": "pd.factorize \u00b7 call"
     },
     "call_pd_crosstab": {
         "scope": "python",
-        "prefix": "call_pd_crosstab",
+        "prefix": "",
         "body": "pd.crosstab(${1:index}, ${2:columns})$0",
         "description": "pd.crosstab \u00b7 call"
     },
     "call_pd_pivot_table": {
         "scope": "python",
-        "prefix": "call_pd_pivot_table",
+        "prefix": "",
         "body": "pd.pivot_table(${1:data})$0",
         "description": "pd.pivot_table \u00b7 call"
     },
     "call_pd_categoricaldtype": {
         "scope": "python",
-        "prefix": "call_pd_categoricaldtype",
+        "prefix": "",
         "body": "pd.CategoricalDtype()$0",
         "description": "pd.CategoricalDtype \u00b7 call"
     },
     "call_pd_rangeindex": {
         "scope": "python",
-        "prefix": "call_pd_rangeindex",
+        "prefix": "",
         "body": "pd.RangeIndex()$0",
         "description": "pd.RangeIndex \u00b7 call"
     },
     "call_pd_option_context": {
         "scope": "python",
-        "prefix": "call_pd_option_context",
+        "prefix": "",
         "body": "pd.option_context(${1:args})$0",
         "description": "pd.option_context \u00b7 call"
     },
     "call_pd_set_option": {
         "scope": "python",
-        "prefix": "call_pd_set_option",
+        "prefix": "",
         "body": "pd.set_option(${1:args})$0",
         "description": "pd.set_option \u00b7 call"
     },
     "call_pd_get_option": {
         "scope": "python",
-        "prefix": "call_pd_get_option",
+        "prefix": "",
         "body": "pd.get_option(${1:pat})$0",
         "description": "pd.get_option \u00b7 call"
     },
     "call_pd_reset_option": {
         "scope": "python",
-        "prefix": "call_pd_reset_option",
+        "prefix": "",
         "body": "pd.reset_option(${1:pat})$0",
         "description": "pd.reset_option \u00b7 call"
     },
     "call_df_head": {
         "scope": "python",
-        "prefix": "call_df_head",
+        "prefix": "",
         "body": "df.head(n=${1:5})$0",
         "description": "df.head \u00b7 call"
     },
     "call_df_tail": {
         "scope": "python",
-        "prefix": "call_df_tail",
+        "prefix": "",
         "body": "df.tail(n=${1:5})$0",
         "description": "df.tail \u00b7 call"
     },
     "call_df_sample": {
         "scope": "python",
-        "prefix": "call_df_sample",
+        "prefix": "",
         "body": "df.sample(n=${1:3})$0",
         "description": "df.sample \u00b7 call"
     },
     "call_df_info": {
         "scope": "python",
-        "prefix": "call_df_info",
+        "prefix": "",
         "body": "df.info()$0",
         "description": "df.info \u00b7 call"
     },
     "call_df_describe": {
         "scope": "python",
-        "prefix": "call_df_describe",
+        "prefix": "",
         "body": "df.describe()$0",
         "description": "df.describe \u00b7 call"
     },
     "call_df_sort_values": {
         "scope": "python",
-        "prefix": "call_df_sort_values",
+        "prefix": "",
         "body": "df.sort_values(by=\"${1:column_name}\", ascending=${2:False})$0",
         "description": "df.sort_values \u00b7 by column"
     },
     "call_df_sort_values_2": {
         "scope": "python",
-        "prefix": "call_df_sort_values_2",
+        "prefix": "",
         "body": "df.sort_values(by=[\"${1:column_a}\", \"${2:column_b}\"], ascending=[${3:True}, ${4:False}])$0",
         "description": "df.sort_values \u00b7 by multiple columns"
     },
     "call_df_query": {
         "scope": "python",
-        "prefix": "call_df_query",
+        "prefix": "",
         "body": "df.query(\"`${1:column_name}` ${2:>} @${3:threshold}\")$0",
         "description": "df.query \u00b7 compare with a Python variable"
     },
     "call_df_groupby": {
         "scope": "python",
-        "prefix": "call_df_groupby",
+        "prefix": "",
         "body": "df.groupby(by=\"${1:column_name}\")$0",
         "description": "df.groupby \u00b7 group by column"
     },
     "call_df_groupby_2": {
         "scope": "python",
-        "prefix": "call_df_groupby_2",
+        "prefix": "",
         "body": "df.groupby(by=[\"${1:column_a}\", \"${2:column_b}\"])$0",
         "description": "df.groupby \u00b7 group by multiple columns"
     },
     "call_df_agg": {
         "scope": "python",
-        "prefix": "call_df_agg",
+        "prefix": "",
         "body": "df.agg({\"${1:column_name}\": \"${2:sum}\"})$0",
         "description": "df.agg \u00b7 per-column aggregations"
     },
     "call_df_merge": {
         "scope": "python",
-        "prefix": "call_df_merge",
+        "prefix": "",
         "body": "df.merge(${1:other_df}, on=\"${2:column_name}\", how=\"${3:inner}\")$0",
         "description": "df.merge \u00b7 shared key"
     },
     "call_df_merge_2": {
         "scope": "python",
-        "prefix": "call_df_merge_2",
+        "prefix": "",
         "body": "df.merge(${1:other_df}, left_on=\"${2:left_column}\", right_on=\"${3:right_column}\", how=\"${4:inner}\")$0",
         "description": "df.merge \u00b7 different keys"
     },
     "call_df_join": {
         "scope": "python",
-        "prefix": "call_df_join",
+        "prefix": "",
         "body": "df.join(${1:other})$0",
         "description": "df.join \u00b7 call"
     },
     "call_df_apply": {
         "scope": "python",
-        "prefix": "call_df_apply",
+        "prefix": "",
         "body": "df.apply(${1:function}, axis=${2:1})$0",
         "description": "df.apply \u00b7 apply across rows"
     },
     "call_df_apply_2": {
         "scope": "python",
-        "prefix": "call_df_apply_2",
+        "prefix": "",
         "body": "df.apply(${1:function}, axis=${2:0})$0",
         "description": "df.apply \u00b7 apply across columns"
     },
     "call_df_map": {
         "scope": "python",
-        "prefix": "call_df_map",
+        "prefix": "",
         "body": "df.map(${1:function})$0",
         "description": "df.map \u00b7 call"
     },
     "call_df_rename": {
         "scope": "python",
-        "prefix": "call_df_rename",
+        "prefix": "",
         "body": "df.rename(columns={\"${1:old_name}\": \"${2:new_name}\"})$0",
         "description": "df.rename \u00b7 rename columns"
     },
     "call_df_rename_axis": {
         "scope": "python",
-        "prefix": "call_df_rename_axis",
+        "prefix": "",
         "body": "df.rename_axis()$0",
         "description": "df.rename_axis \u00b7 call"
     },
     "call_df_assign": {
         "scope": "python",
-        "prefix": "call_df_assign",
+        "prefix": "",
         "body": "df.assign()$0",
         "description": "df.assign \u00b7 call"
     },
     "call_df_drop": {
         "scope": "python",
-        "prefix": "call_df_drop",
+        "prefix": "",
         "body": "df.drop(columns=[\"${1:column_name}\"])$0",
         "description": "df.drop \u00b7 drop columns"
     },
     "call_df_dropna": {
         "scope": "python",
-        "prefix": "call_df_dropna",
+        "prefix": "",
         "body": "df.dropna(subset=[\"${1:column_name}\"])$0",
         "description": "df.dropna \u00b7 check specific columns"
     },
     "call_df_fillna": {
         "scope": "python",
-        "prefix": "call_df_fillna",
+        "prefix": "",
         "body": "df.fillna(${1:value})$0",
         "description": "df.fillna \u00b7 fill missing values"
     },
     "call_df_drop_duplicates": {
         "scope": "python",
-        "prefix": "call_df_drop_duplicates",
+        "prefix": "",
         "body": "df.drop_duplicates()$0",
         "description": "df.drop_duplicates \u00b7 call"
     },
     "call_df_select_dtypes": {
         "scope": "python",
-        "prefix": "call_df_select_dtypes",
+        "prefix": "",
         "body": "df.select_dtypes()$0",
         "description": "df.select_dtypes \u00b7 call"
     },
     "call_df_reset_index": {
         "scope": "python",
-        "prefix": "call_df_reset_index",
+        "prefix": "",
         "body": "df.reset_index()$0",
         "description": "df.reset_index \u00b7 call"
     },
     "call_df_set_index": {
         "scope": "python",
-        "prefix": "call_df_set_index",
+        "prefix": "",
         "body": "df.set_index(${1:keys})$0",
         "description": "df.set_index \u00b7 call"
     },
     "call_df_reindex": {
         "scope": "python",
-        "prefix": "call_df_reindex",
+        "prefix": "",
         "body": "df.reindex()$0",
         "description": "df.reindex \u00b7 call"
     },
     "call_df_astype": {
         "scope": "python",
-        "prefix": "call_df_astype",
+        "prefix": "",
         "body": "df.astype(${1:dtype})$0",
         "description": "df.astype \u00b7 call"
     },
     "call_df_value_counts": {
         "scope": "python",
-        "prefix": "call_df_value_counts",
+        "prefix": "",
         "body": "df.value_counts()$0",
         "description": "df.value_counts \u00b7 call"
     },
     "call_df_to_dict": {
         "scope": "python",
-        "prefix": "call_df_to_dict",
+        "prefix": "",
         "body": "df.to_dict()$0",
         "description": "df.to_dict \u00b7 call"
     },
     "call_df_to_numpy": {
         "scope": "python",
-        "prefix": "call_df_to_numpy",
+        "prefix": "",
         "body": "df.to_numpy()$0",
         "description": "df.to_numpy \u00b7 call"
     },
     "call_df_to_csv": {
         "scope": "python",
-        "prefix": "call_df_to_csv",
+        "prefix": "",
         "body": "df.to_csv()$0",
         "description": "df.to_csv \u00b7 call"
     },
     "call_df_to_excel": {
         "scope": "python",
-        "prefix": "call_df_to_excel",
+        "prefix": "",
         "body": "df.to_excel(\"${1:file.xlsx}\")$0",
         "description": "df.to_excel \u00b7 call"
     },
     "call_df_to_string": {
         "scope": "python",
-        "prefix": "call_df_to_string",
+        "prefix": "",
         "body": "df.to_string()$0",
         "description": "df.to_string \u00b7 call"
     },
     "call_df_memory_usage": {
         "scope": "python",
-        "prefix": "call_df_memory_usage",
+        "prefix": "",
         "body": "df.memory_usage()$0",
         "description": "df.memory_usage \u00b7 call"
     },
     "call_df_equals": {
         "scope": "python",
-        "prefix": "call_df_equals",
+        "prefix": "",
         "body": "df.equals(${1:other})$0",
         "description": "df.equals \u00b7 call"
     },
     "call_df_count": {
         "scope": "python",
-        "prefix": "call_df_count",
+        "prefix": "",
         "body": "df.count()$0",
         "description": "df.count \u00b7 call"
     },
     "call_df_nunique": {
         "scope": "python",
-        "prefix": "call_df_nunique",
+        "prefix": "",
         "body": "df.nunique()$0",
         "description": "df.nunique \u00b7 call"
     },
     "call_df_quantile": {
         "scope": "python",
-        "prefix": "call_df_quantile",
+        "prefix": "",
         "body": "df.quantile()$0",
         "description": "df.quantile \u00b7 call"
     },
     "call_df_mean": {
         "scope": "python",
-        "prefix": "call_df_mean",
+        "prefix": "",
         "body": "df.mean()$0",
         "description": "df.mean \u00b7 call"
     },
     "call_df_median": {
         "scope": "python",
-        "prefix": "call_df_median",
+        "prefix": "",
         "body": "df.median()$0",
         "description": "df.median \u00b7 call"
     },
     "call_df_sum": {
         "scope": "python",
-        "prefix": "call_df_sum",
+        "prefix": "",
         "body": "df.sum()$0",
         "description": "df.sum \u00b7 call"
     },
     "call_df_copy": {
         "scope": "python",
-        "prefix": "call_df_copy",
+        "prefix": "",
         "body": "df.copy()$0",
         "description": "df.copy \u00b7 call"
     },
     "call_df_isna": {
         "scope": "python",
-        "prefix": "call_df_isna",
+        "prefix": "",
         "body": "df.isna()$0",
         "description": "df.isna \u00b7 call"
     },
     "call_df_notna": {
         "scope": "python",
-        "prefix": "call_df_notna",
+        "prefix": "",
         "body": "df.notna()$0",
         "description": "df.notna \u00b7 call"
     },
     "call_df_iterrows": {
         "scope": "python",
-        "prefix": "call_df_iterrows",
+        "prefix": "",
         "body": "df.iterrows()$0",
         "description": "df.iterrows \u00b7 call"
     },
     "call_df_where": {
         "scope": "python",
-        "prefix": "call_df_where",
+        "prefix": "",
         "body": "df.where(${1:cond})$0",
         "description": "df.where \u00b7 call"
     },
     "call_df_pivot_table": {
         "scope": "python",
-        "prefix": "call_df_pivot_table",
+        "prefix": "",
         "body": "df.pivot_table()$0",
         "description": "df.pivot_table \u00b7 call"
     },
     "call_df_isnull": {
         "scope": "python",
-        "prefix": "call_df_isnull",
+        "prefix": "",
         "body": "df.isnull()$0",
         "description": "df.isnull \u00b7 call"
     },
     "call_df_loc": {
         "scope": "python",
-        "prefix": "call_df_loc",
+        "prefix": "",
         "body": "df.loc[${1::}, \"${2:column_name}\"]$0",
         "description": "df.loc \u00b7 row and column labels"
     },
     "call_df_iloc": {
         "scope": "python",
-        "prefix": "call_df_iloc",
+        "prefix": "",
         "body": "df.iloc[${1::}, ${2:0}]$0",
         "description": "df.iloc \u00b7 row and column positions"
     },
     "call_series_head": {
         "scope": "python",
-        "prefix": "call_series_head",
+        "prefix": "",
         "body": "series.head(n=${1:5})$0",
         "description": "series.head \u00b7 call"
     },
     "call_series_tail": {
         "scope": "python",
-        "prefix": "call_series_tail",
+        "prefix": "",
         "body": "series.tail(n=${1:5})$0",
         "description": "series.tail \u00b7 call"
     },
     "call_series_sample": {
         "scope": "python",
-        "prefix": "call_series_sample",
+        "prefix": "",
         "body": "series.sample(n=${1:3})$0",
         "description": "series.sample \u00b7 call"
     },
     "call_series_describe": {
         "scope": "python",
-        "prefix": "call_series_describe",
+        "prefix": "",
         "body": "series.describe()$0",
         "description": "series.describe \u00b7 call"
     },
     "call_series_sort_values": {
         "scope": "python",
-        "prefix": "call_series_sort_values",
+        "prefix": "",
         "body": "series.sort_values(ascending=${1:False})$0",
         "description": "series.sort_values \u00b7 Series"
     },
     "call_series_agg": {
         "scope": "python",
-        "prefix": "call_series_agg",
+        "prefix": "",
         "body": "series.agg([\"${1:sum}\", \"${2:mean}\"])$0",
         "description": "series.agg \u00b7 multiple aggregations"
     },
     "call_series_apply": {
         "scope": "python",
-        "prefix": "call_series_apply",
+        "prefix": "",
         "body": "series.apply(${1:function})$0",
         "description": "series.apply \u00b7 apply to each value"
     },
     "call_series_map": {
         "scope": "python",
-        "prefix": "call_series_map",
+        "prefix": "",
         "body": "series.map()$0",
         "description": "series.map \u00b7 call"
     },
     "call_series_rename": {
         "scope": "python",
-        "prefix": "call_series_rename",
+        "prefix": "",
         "body": "series.rename()$0",
         "description": "series.rename \u00b7 call"
     },
     "call_series_rename_axis": {
         "scope": "python",
-        "prefix": "call_series_rename_axis",
+        "prefix": "",
         "body": "series.rename_axis()$0",
         "description": "series.rename_axis \u00b7 call"
     },
     "call_series_drop": {
         "scope": "python",
-        "prefix": "call_series_drop",
+        "prefix": "",
         "body": "series.drop()$0",
         "description": "series.drop \u00b7 call"
     },
     "call_series_dropna": {
         "scope": "python",
-        "prefix": "call_series_dropna",
+        "prefix": "",
         "body": "series.dropna()$0",
         "description": "series.dropna \u00b7 call"
     },
     "call_series_fillna": {
         "scope": "python",
-        "prefix": "call_series_fillna",
+        "prefix": "",
         "body": "series.fillna(${1:value})$0",
         "description": "series.fillna \u00b7 call"
     },
     "call_series_drop_duplicates": {
         "scope": "python",
-        "prefix": "call_series_drop_duplicates",
+        "prefix": "",
         "body": "series.drop_duplicates()$0",
         "description": "series.drop_duplicates \u00b7 call"
     },
     "call_series_reset_index": {
         "scope": "python",
-        "prefix": "call_series_reset_index",
+        "prefix": "",
         "body": "series.reset_index()$0",
         "description": "series.reset_index \u00b7 call"
     },
     "call_series_reindex": {
         "scope": "python",
-        "prefix": "call_series_reindex",
+        "prefix": "",
         "body": "series.reindex()$0",
         "description": "series.reindex \u00b7 call"
     },
     "call_series_astype": {
         "scope": "python",
-        "prefix": "call_series_astype",
+        "prefix": "",
         "body": "series.astype(${1:dtype})$0",
         "description": "series.astype \u00b7 call"
     },
     "call_series_value_counts": {
         "scope": "python",
-        "prefix": "call_series_value_counts",
+        "prefix": "",
         "body": "series.value_counts()$0",
         "description": "series.value_counts \u00b7 call"
     },
     "call_series_unique": {
         "scope": "python",
-        "prefix": "call_series_unique",
+        "prefix": "",
         "body": "series.unique()$0",
         "description": "series.unique \u00b7 call"
     },
     "call_series_nunique": {
         "scope": "python",
-        "prefix": "call_series_nunique",
+        "prefix": "",
         "body": "series.nunique()$0",
         "description": "series.nunique \u00b7 call"
     },
     "call_series_mode": {
         "scope": "python",
-        "prefix": "call_series_mode",
+        "prefix": "",
         "body": "series.mode()$0",
         "description": "series.mode \u00b7 call"
     },
     "call_series_to_dict": {
         "scope": "python",
-        "prefix": "call_series_to_dict",
+        "prefix": "",
         "body": "series.to_dict()$0",
         "description": "series.to_dict \u00b7 call"
     },
     "call_series_to_numpy": {
         "scope": "python",
-        "prefix": "call_series_to_numpy",
+        "prefix": "",
         "body": "series.to_numpy()$0",
         "description": "series.to_numpy \u00b7 call"
     },
     "call_series_count": {
         "scope": "python",
-        "prefix": "call_series_count",
+        "prefix": "",
         "body": "series.count()$0",
         "description": "series.count \u00b7 call"
     },
     "call_series_quantile": {
         "scope": "python",
-        "prefix": "call_series_quantile",
+        "prefix": "",
         "body": "series.quantile()$0",
         "description": "series.quantile \u00b7 call"
     },
     "call_series_mean": {
         "scope": "python",
-        "prefix": "call_series_mean",
+        "prefix": "",
         "body": "series.mean()$0",
         "description": "series.mean \u00b7 call"
     },
     "call_series_median": {
         "scope": "python",
-        "prefix": "call_series_median",
+        "prefix": "",
         "body": "series.median()$0",
         "description": "series.median \u00b7 call"
     },
     "call_series_sum": {
         "scope": "python",
-        "prefix": "call_series_sum",
+        "prefix": "",
         "body": "series.sum()$0",
         "description": "series.sum \u00b7 call"
     },
     "call_series_between": {
         "scope": "python",
-        "prefix": "call_series_between",
+        "prefix": "",
         "body": "series.between(${1:left}, ${2:right})$0",
         "description": "series.between \u00b7 call"
     },
     "call_series_where": {
         "scope": "python",
-        "prefix": "call_series_where",
+        "prefix": "",
         "body": "series.where(${1:cond})$0",
         "description": "series.where \u00b7 call"
     },
     "call_series_eq": {
         "scope": "python",
-        "prefix": "call_series_eq",
+        "prefix": "",
         "body": "series.eq(${1:other})$0",
         "description": "series.eq \u00b7 call"
     },
     "call_series_ge": {
         "scope": "python",
-        "prefix": "call_series_ge",
+        "prefix": "",
         "body": "series.ge(${1:other})$0",
         "description": "series.ge \u00b7 call"
     },
     "call_series_gt": {
         "scope": "python",
-        "prefix": "call_series_gt",
+        "prefix": "",
         "body": "series.gt(${1:other})$0",
         "description": "series.gt \u00b7 call"
     },
     "call_series_le": {
         "scope": "python",
-        "prefix": "call_series_le",
+        "prefix": "",
         "body": "series.le(${1:other})$0",
         "description": "series.le \u00b7 call"
     },
     "call_series_lt": {
         "scope": "python",
-        "prefix": "call_series_lt",
+        "prefix": "",
         "body": "series.lt(${1:other})$0",
         "description": "series.lt \u00b7 call"
     },
     "call_series_isna": {
         "scope": "python",
-        "prefix": "call_series_isna",
+        "prefix": "",
         "body": "series.isna()$0",
         "description": "series.isna \u00b7 call"
     },
     "call_series_notna": {
         "scope": "python",
-        "prefix": "call_series_notna",
+        "prefix": "",
         "body": "series.notna()$0",
         "description": "series.notna \u00b7 call"
     },
     "call_series_isnull": {
         "scope": "python",
-        "prefix": "call_series_isnull",
+        "prefix": "",
         "body": "series.isnull()$0",
         "description": "series.isnull \u00b7 call"
     },
     "call_series_copy": {
         "scope": "python",
-        "prefix": "call_series_copy",
+        "prefix": "",
         "body": "series.copy()$0",
         "description": "series.copy \u00b7 call"
     },
     "call_series_to_frame": {
         "scope": "python",
-        "prefix": "call_series_to_frame",
+        "prefix": "",
         "body": "series.to_frame()$0",
         "description": "series.to_frame \u00b7 call"
     },
     "call_grouped_agg": {
         "scope": "python",
-        "prefix": "call_grouped_agg",
+        "prefix": "",
         "body": "grouped.agg({\"${1:column_name}\": \"${2:sum}\"})$0",
         "description": "grouped.agg \u00b7 per-column aggregations"
     },
     "call_grouped_agg_2": {
         "scope": "python",
-        "prefix": "call_grouped_agg_2",
+        "prefix": "",
         "body": "grouped.agg(${1:result_name}=(\"${2:column_name}\", \"${3:sum}\"))$0",
         "description": "grouped.agg \u00b7 named aggregations"
     },
     "call_grouped_apply": {
         "scope": "python",
-        "prefix": "call_grouped_apply",
+        "prefix": "",
         "body": "grouped.apply(${1:function}, ${2:args})$0",
         "description": "grouped.apply \u00b7 call"
     },
     "call_grouped_mean": {
         "scope": "python",
-        "prefix": "call_grouped_mean",
+        "prefix": "",
         "body": "grouped.mean()$0",
         "description": "grouped.mean \u00b7 call"
     },
     "call_grouped_sum": {
         "scope": "python",
-        "prefix": "call_grouped_sum",
+        "prefix": "",
         "body": "grouped.sum()$0",
         "description": "grouped.sum \u00b7 call"
     },
     "call_grouped_count": {
         "scope": "python",
-        "prefix": "call_grouped_count",
+        "prefix": "",
         "body": "grouped.count()$0",
         "description": "grouped.count \u00b7 call"
     },
     "call_grouped_size": {
         "scope": "python",
-        "prefix": "call_grouped_size",
+        "prefix": "",
         "body": "grouped.size()$0",
         "description": "grouped.size \u00b7 call"
     },
     "call_grouped_transform": {
         "scope": "python",
-        "prefix": "call_grouped_transform",
+        "prefix": "",
         "body": "grouped.transform(${1:function}, ${2:args})$0",
         "description": "grouped.transform \u00b7 call"
     },
     "call_grouped_filter": {
         "scope": "python",
-        "prefix": "call_grouped_filter",
+        "prefix": "",
         "body": "grouped.filter(${1:function}, ${2:args})$0",
         "description": "grouped.filter \u00b7 call"
     },
     "call_series_grouped_agg": {
         "scope": "python",
-        "prefix": "call_series_grouped_agg",
+        "prefix": "",
         "body": "series_grouped.agg([\"${1:sum}\", \"${2:mean}\"])$0",
         "description": "series_grouped.agg \u00b7 multiple aggregations"
     },
     "call_series_grouped_apply": {
         "scope": "python",
-        "prefix": "call_series_grouped_apply",
+        "prefix": "",
         "body": "series_grouped.apply(${1:function}, ${2:args})$0",
         "description": "series_grouped.apply \u00b7 call"
     },
     "call_series_grouped_mean": {
         "scope": "python",
-        "prefix": "call_series_grouped_mean",
+        "prefix": "",
         "body": "series_grouped.mean()$0",
         "description": "series_grouped.mean \u00b7 call"
     },
     "call_series_grouped_sum": {
         "scope": "python",
-        "prefix": "call_series_grouped_sum",
+        "prefix": "",
         "body": "series_grouped.sum()$0",
         "description": "series_grouped.sum \u00b7 call"
     },
     "call_series_grouped_count": {
         "scope": "python",
-        "prefix": "call_series_grouped_count",
+        "prefix": "",
         "body": "series_grouped.count()$0",
         "description": "series_grouped.count \u00b7 call"
     },
     "call_series_grouped_size": {
         "scope": "python",
-        "prefix": "call_series_grouped_size",
+        "prefix": "",
         "body": "series_grouped.size()$0",
         "description": "series_grouped.size \u00b7 call"
     },
     "call_series_grouped_transform": {
         "scope": "python",
-        "prefix": "call_series_grouped_transform",
+        "prefix": "",
         "body": "series_grouped.transform(${1:function}, ${2:args})$0",
         "description": "series_grouped.transform \u00b7 call"
     },
     "call_series_grouped_filter": {
         "scope": "python",
-        "prefix": "call_series_grouped_filter",
+        "prefix": "",
         "body": "series_grouped.filter(${1:function}, ${2:args})$0",
         "description": "series_grouped.filter \u00b7 call"
     },
     "call_np_array": {
         "scope": "python",
-        "prefix": "call_np_array",
+        "prefix": "",
         "body": "np.array(${1:values})$0",
         "description": "np.array \u00b7 call"
     },
     "call_np_asarray": {
         "scope": "python",
-        "prefix": "call_np_asarray",
+        "prefix": "",
         "body": "np.asarray(${1:a})$0",
         "description": "np.asarray \u00b7 call"
     },
     "call_np_zeros": {
         "scope": "python",
-        "prefix": "call_np_zeros",
+        "prefix": "",
         "body": "np.zeros(${1:shape})$0",
         "description": "np.zeros \u00b7 call"
     },
     "call_np_ones": {
         "scope": "python",
-        "prefix": "call_np_ones",
+        "prefix": "",
         "body": "np.ones(${1:shape})$0",
         "description": "np.ones \u00b7 call"
     },
     "call_np_full": {
         "scope": "python",
-        "prefix": "call_np_full",
+        "prefix": "",
         "body": "np.full(${1:shape}, ${2:fill_value})$0",
         "description": "np.full \u00b7 call"
     },
     "call_np_eye": {
         "scope": "python",
-        "prefix": "call_np_eye",
+        "prefix": "",
         "body": "np.eye(${1:N})$0",
         "description": "np.eye \u00b7 call"
     },
     "call_np_empty": {
         "scope": "python",
-        "prefix": "call_np_empty",
+        "prefix": "",
         "body": "np.empty(${1:shape})$0",
         "description": "np.empty \u00b7 call"
     },
     "call_np_arange": {
         "scope": "python",
-        "prefix": "call_np_arange",
+        "prefix": "",
         "body": "np.arange(${1:start}, ${2:stop}, ${3:step})$0",
         "description": "np.arange \u00b7 start, stop, step"
     },
     "call_np_linspace": {
         "scope": "python",
-        "prefix": "call_np_linspace",
+        "prefix": "",
         "body": "np.linspace(${1:start}, ${2:stop}, num=${3:50})$0",
         "description": "np.linspace \u00b7 evenly spaced values"
     },
     "call_np_mean": {
         "scope": "python",
-        "prefix": "call_np_mean",
+        "prefix": "",
         "body": "np.mean(${1:array}, axis=${2:0})$0",
         "description": "np.mean \u00b7 choose axis"
     },
     "call_np_mean_2": {
         "scope": "python",
-        "prefix": "call_np_mean_2",
+        "prefix": "",
         "body": "np.mean(${1:array})$0",
         "description": "np.mean \u00b7 all values"
     },
     "call_np_nanmean": {
         "scope": "python",
-        "prefix": "call_np_nanmean",
+        "prefix": "",
         "body": "np.nanmean(${1:a})$0",
         "description": "np.nanmean \u00b7 call"
     },
     "call_np_median": {
         "scope": "python",
-        "prefix": "call_np_median",
+        "prefix": "",
         "body": "np.median(${1:a})$0",
         "description": "np.median \u00b7 call"
     },
     "call_np_std": {
         "scope": "python",
-        "prefix": "call_np_std",
+        "prefix": "",
         "body": "np.std(${1:a})$0",
         "description": "np.std \u00b7 call"
     },
     "call_np_var": {
         "scope": "python",
-        "prefix": "call_np_var",
+        "prefix": "",
         "body": "np.var(${1:a})$0",
         "description": "np.var \u00b7 call"
     },
     "call_np_sum": {
         "scope": "python",
-        "prefix": "call_np_sum",
+        "prefix": "",
         "body": "np.sum(${1:a})$0",
         "description": "np.sum \u00b7 call"
     },
     "call_np_min": {
         "scope": "python",
-        "prefix": "call_np_min",
+        "prefix": "",
         "body": "np.min(${1:a})$0",
         "description": "np.min \u00b7 call"
     },
     "call_np_max": {
         "scope": "python",
-        "prefix": "call_np_max",
+        "prefix": "",
         "body": "np.max(${1:a})$0",
         "description": "np.max \u00b7 call"
     },
     "call_np_argmax": {
         "scope": "python",
-        "prefix": "call_np_argmax",
+        "prefix": "",
         "body": "np.argmax(${1:a})$0",
         "description": "np.argmax \u00b7 call"
     },
     "call_np_argmin": {
         "scope": "python",
-        "prefix": "call_np_argmin",
+        "prefix": "",
         "body": "np.argmin(${1:a})$0",
         "description": "np.argmin \u00b7 call"
     },
     "call_np_percentile": {
         "scope": "python",
-        "prefix": "call_np_percentile",
+        "prefix": "",
         "body": "np.percentile(${1:a}, ${2:q})$0",
         "description": "np.percentile \u00b7 call"
     },
     "call_np_quantile": {
         "scope": "python",
-        "prefix": "call_np_quantile",
+        "prefix": "",
         "body": "np.quantile(${1:a}, ${2:q})$0",
         "description": "np.quantile \u00b7 call"
     },
     "call_np_reshape": {
         "scope": "python",
-        "prefix": "call_np_reshape",
+        "prefix": "",
         "body": "np.reshape(${1:a}, (${2:rows}, ${3:columns}))$0",
         "description": "np.reshape \u00b7 call"
     },
     "call_np_concatenate": {
         "scope": "python",
-        "prefix": "call_np_concatenate",
+        "prefix": "",
         "body": "np.concatenate(${1:arrays})$0",
         "description": "np.concatenate \u00b7 call"
     },
     "call_np_stack": {
         "scope": "python",
-        "prefix": "call_np_stack",
+        "prefix": "",
         "body": "np.stack(${1:arrays})$0",
         "description": "np.stack \u00b7 call"
     },
     "call_np_vstack": {
         "scope": "python",
-        "prefix": "call_np_vstack",
+        "prefix": "",
         "body": "np.vstack(${1:tup})$0",
         "description": "np.vstack \u00b7 call"
     },
     "call_np_hstack": {
         "scope": "python",
-        "prefix": "call_np_hstack",
+        "prefix": "",
         "body": "np.hstack(${1:tup})$0",
         "description": "np.hstack \u00b7 call"
     },
     "call_np_dstack": {
         "scope": "python",
-        "prefix": "call_np_dstack",
+        "prefix": "",
         "body": "np.dstack(${1:tup})$0",
         "description": "np.dstack \u00b7 call"
     },
     "call_np_split": {
         "scope": "python",
-        "prefix": "call_np_split",
+        "prefix": "",
         "body": "np.split(${1:ary}, ${2:indices_or_sections})$0",
         "description": "np.split \u00b7 call"
     },
     "call_np_vsplit": {
         "scope": "python",
-        "prefix": "call_np_vsplit",
+        "prefix": "",
         "body": "np.vsplit(${1:ary}, ${2:indices_or_sections})$0",
         "description": "np.vsplit \u00b7 call"
     },
     "call_np_hsplit": {
         "scope": "python",
-        "prefix": "call_np_hsplit",
+        "prefix": "",
         "body": "np.hsplit(${1:ary}, ${2:indices_or_sections})$0",
         "description": "np.hsplit \u00b7 call"
     },
     "call_np_dsplit": {
         "scope": "python",
-        "prefix": "call_np_dsplit",
+        "prefix": "",
         "body": "np.dsplit(${1:ary}, ${2:indices_or_sections})$0",
         "description": "np.dsplit \u00b7 call"
     },
     "call_np_where": {
         "scope": "python",
-        "prefix": "call_np_where",
+        "prefix": "",
         "body": "np.where(${1:condition}, ${2:when_true}, ${3:when_false})$0",
         "description": "np.where \u00b7 call"
     },
     "call_np_take": {
         "scope": "python",
-        "prefix": "call_np_take",
+        "prefix": "",
         "body": "np.take(${1:a}, ${2:indices})$0",
         "description": "np.take \u00b7 call"
     },
     "call_np_sort": {
         "scope": "python",
-        "prefix": "call_np_sort",
+        "prefix": "",
         "body": "np.sort(${1:a})$0",
         "description": "np.sort \u00b7 call"
     },
     "call_np_argsort": {
         "scope": "python",
-        "prefix": "call_np_argsort",
+        "prefix": "",
         "body": "np.argsort(${1:a})$0",
         "description": "np.argsort \u00b7 call"
     },
     "call_np_unique": {
         "scope": "python",
-        "prefix": "call_np_unique",
+        "prefix": "",
         "body": "np.unique(${1:ar})$0",
         "description": "np.unique \u00b7 call"
     },
     "call_np_all": {
         "scope": "python",
-        "prefix": "call_np_all",
+        "prefix": "",
         "body": "np.all(${1:a})$0",
         "description": "np.all \u00b7 call"
     },
     "call_np_any": {
         "scope": "python",
-        "prefix": "call_np_any",
+        "prefix": "",
         "body": "np.any(${1:a})$0",
         "description": "np.any \u00b7 call"
     },
     "call_np_array_equal": {
         "scope": "python",
-        "prefix": "call_np_array_equal",
+        "prefix": "",
         "body": "np.array_equal(${1:a}, ${2:b})$0",
         "description": "np.array_equal \u00b7 call"
     },
     "call_np_allclose": {
         "scope": "python",
-        "prefix": "call_np_allclose",
+        "prefix": "",
         "body": "np.allclose(${1:a}, ${2:b})$0",
         "description": "np.allclose \u00b7 call"
     },
     "call_np_shares_memory": {
         "scope": "python",
-        "prefix": "call_np_shares_memory",
+        "prefix": "",
         "body": "np.shares_memory(${1:a}, ${2:b})$0",
         "description": "np.shares_memory \u00b7 call"
     },
     "call_np_matrix": {
         "scope": "python",
-        "prefix": "call_np_matrix",
+        "prefix": "",
         "body": "np.matrix(${1:data})$0",
         "description": "np.matrix \u00b7 call"
     },
     "call_np_isfinite": {
         "scope": "python",
-        "prefix": "call_np_isfinite",
+        "prefix": "",
         "body": "np.isfinite(${1:x})$0",
         "description": "np.isfinite \u00b7 call"
     },
     "call_np_isnan": {
         "scope": "python",
-        "prefix": "call_np_isnan",
+        "prefix": "",
         "body": "np.isnan(${1:x})$0",
         "description": "np.isnan \u00b7 call"
     },
     "call_np_sqrt": {
         "scope": "python",
-        "prefix": "call_np_sqrt",
+        "prefix": "",
         "body": "np.sqrt(${1:x})$0",
         "description": "np.sqrt \u00b7 call"
     },
     "call_np_ceil": {
         "scope": "python",
-        "prefix": "call_np_ceil",
+        "prefix": "",
         "body": "np.ceil(${1:x})$0",
         "description": "np.ceil \u00b7 call"
     },
     "call_np_floor": {
         "scope": "python",
-        "prefix": "call_np_floor",
+        "prefix": "",
         "body": "np.floor(${1:x})$0",
         "description": "np.floor \u00b7 call"
     },
     "call_np_rint": {
         "scope": "python",
-        "prefix": "call_np_rint",
+        "prefix": "",
         "body": "np.rint(${1:x})$0",
         "description": "np.rint \u00b7 call"
     },
     "call_np_sin": {
         "scope": "python",
-        "prefix": "call_np_sin",
+        "prefix": "",
         "body": "np.sin(${1:x})$0",
         "description": "np.sin \u00b7 call"
     },
     "call_np_cos": {
         "scope": "python",
-        "prefix": "call_np_cos",
+        "prefix": "",
         "body": "np.cos(${1:x})$0",
         "description": "np.cos \u00b7 call"
     },
     "call_np_radians": {
         "scope": "python",
-        "prefix": "call_np_radians",
+        "prefix": "",
         "body": "np.radians(${1:x})$0",
         "description": "np.radians \u00b7 call"
     },
     "call_np_clip": {
         "scope": "python",
-        "prefix": "call_np_clip",
+        "prefix": "",
         "body": "np.clip(${1:a})$0",
         "description": "np.clip \u00b7 call"
     },
     "call_np_dot": {
         "scope": "python",
-        "prefix": "call_np_dot",
+        "prefix": "",
         "body": "np.dot(${1:a}, ${2:b})$0",
         "description": "np.dot \u00b7 call"
     },
     "call_np_matmul": {
         "scope": "python",
-        "prefix": "call_np_matmul",
+        "prefix": "",
         "body": "np.matmul(${1:a}, ${2:b})$0",
         "description": "np.matmul \u00b7 call"
     },
     "call_np_corrcoef": {
         "scope": "python",
-        "prefix": "call_np_corrcoef",
+        "prefix": "",
         "body": "np.corrcoef(${1:x})$0",
         "description": "np.corrcoef \u00b7 call"
     },
     "call_np_iinfo": {
         "scope": "python",
-        "prefix": "call_np_iinfo",
+        "prefix": "",
         "body": "np.iinfo(${1:int_type})$0",
         "description": "np.iinfo \u00b7 call"
     },
     "call_np_dtype": {
         "scope": "python",
-        "prefix": "call_np_dtype",
+        "prefix": "",
         "body": "np.dtype(\"${1:float64}\")$0",
         "description": "np.dtype \u00b7 call"
     },
     "call_arr_reshape": {
         "scope": "python",
-        "prefix": "call_arr_reshape",
+        "prefix": "",
         "body": "arr.reshape(${1:shape})$0",
         "description": "arr.reshape \u00b7 call"
     },
     "call_arr_astype": {
         "scope": "python",
-        "prefix": "call_arr_astype",
+        "prefix": "",
         "body": "arr.astype(${1:dtype})$0",
         "description": "arr.astype \u00b7 call"
     },
     "call_arr_sum": {
         "scope": "python",
-        "prefix": "call_arr_sum",
+        "prefix": "",
         "body": "arr.sum()$0",
         "description": "arr.sum \u00b7 call"
     },
     "call_arr_mean": {
         "scope": "python",
-        "prefix": "call_arr_mean",
+        "prefix": "",
         "body": "arr.mean()$0",
         "description": "arr.mean \u00b7 call"
     },
     "call_arr_std": {
         "scope": "python",
-        "prefix": "call_arr_std",
+        "prefix": "",
         "body": "arr.std()$0",
         "description": "arr.std \u00b7 call"
     },
     "call_arr_min": {
         "scope": "python",
-        "prefix": "call_arr_min",
+        "prefix": "",
         "body": "arr.min()$0",
         "description": "arr.min \u00b7 call"
     },
     "call_arr_max": {
         "scope": "python",
-        "prefix": "call_arr_max",
+        "prefix": "",
         "body": "arr.max()$0",
         "description": "arr.max \u00b7 call"
     },
     "call_arr_sort": {
         "scope": "python",
-        "prefix": "call_arr_sort",
+        "prefix": "",
         "body": "arr.sort()$0",
         "description": "arr.sort \u00b7 call"
     },
     "call_arr_flatten": {
         "scope": "python",
-        "prefix": "call_arr_flatten",
+        "prefix": "",
         "body": "arr.flatten()$0",
         "description": "arr.flatten \u00b7 call"
     },
     "call_arr_ravel": {
         "scope": "python",
-        "prefix": "call_arr_ravel",
+        "prefix": "",
         "body": "arr.ravel()$0",
         "description": "arr.ravel \u00b7 call"
     },
     "call_arr_copy": {
         "scope": "python",
-        "prefix": "call_arr_copy",
+        "prefix": "",
         "body": "arr.copy()$0",
         "description": "arr.copy \u00b7 call"
     },
     "call_arr_tolist": {
         "scope": "python",
-        "prefix": "call_arr_tolist",
+        "prefix": "",
         "body": "arr.tolist()$0",
         "description": "arr.tolist \u00b7 call"
     },
     "call_rng_integers": {
         "scope": "python",
-        "prefix": "call_rng_integers",
+        "prefix": "",
         "body": "rng.integers(${1:low})$0",
         "description": "rng.integers \u00b7 call"
     },
     "call_rng_random": {
         "scope": "python",
-        "prefix": "call_rng_random",
+        "prefix": "",
         "body": "rng.random()$0",
         "description": "rng.random \u00b7 call"
     },
     "call_rng_normal": {
         "scope": "python",
-        "prefix": "call_rng_normal",
+        "prefix": "",
         "body": "rng.normal()$0",
         "description": "rng.normal \u00b7 call"
     },
     "call_rng_uniform": {
         "scope": "python",
-        "prefix": "call_rng_uniform",
+        "prefix": "",
         "body": "rng.uniform()$0",
         "description": "rng.uniform \u00b7 call"
     },
     "call_rng_choice": {
         "scope": "python",
-        "prefix": "call_rng_choice",
+        "prefix": "",
         "body": "rng.choice(${1:a})$0",
         "description": "rng.choice \u00b7 call"
     },
     "call_rng_permutation": {
         "scope": "python",
-        "prefix": "call_rng_permutation",
+        "prefix": "",
         "body": "rng.permutation(${1:x})$0",
         "description": "rng.permutation \u00b7 call"
     },
     "call_np_random_default_rng": {
         "scope": "python",
-        "prefix": "call_np_random_default_rng",
+        "prefix": "",
         "body": "np.random.default_rng()$0",
         "description": "np.random.default_rng \u00b7 call"
     },
     "call_np_random_seed": {
         "scope": "python",
-        "prefix": "call_np_random_seed",
+        "prefix": "",
         "body": "np.random.seed()$0",
         "description": "np.random.seed \u00b7 call"
     },
     "call_statistics_mean": {
         "scope": "python",
-        "prefix": "call_statistics_mean",
+        "prefix": "",
         "body": "statistics.mean(${1:data})$0",
         "description": "statistics.mean \u00b7 call"
     },
     "call_statistics_fmean": {
         "scope": "python",
-        "prefix": "call_statistics_fmean",
+        "prefix": "",
         "body": "statistics.fmean(${1:data})$0",
         "description": "statistics.fmean \u00b7 call"
     },
     "call_statistics_median": {
         "scope": "python",
-        "prefix": "call_statistics_median",
+        "prefix": "",
         "body": "statistics.median(${1:data})$0",
         "description": "statistics.median \u00b7 call"
     },
     "call_statistics_mode": {
         "scope": "python",
-        "prefix": "call_statistics_mode",
+        "prefix": "",
         "body": "statistics.mode(${1:data})$0",
         "description": "statistics.mode \u00b7 call"
     },
     "call_statistics_multimode": {
         "scope": "python",
-        "prefix": "call_statistics_multimode",
+        "prefix": "",
         "body": "statistics.multimode(${1:data})$0",
         "description": "statistics.multimode \u00b7 call"
     },
     "call_statistics_variance": {
         "scope": "python",
-        "prefix": "call_statistics_variance",
+        "prefix": "",
         "body": "statistics.variance(${1:data})$0",
         "description": "statistics.variance \u00b7 call"
     },
     "call_statistics_stdev": {
         "scope": "python",
-        "prefix": "call_statistics_stdev",
+        "prefix": "",
         "body": "statistics.stdev(${1:data})$0",
         "description": "statistics.stdev \u00b7 call"
     },
     "call_statistics_pvariance": {
         "scope": "python",
-        "prefix": "call_statistics_pvariance",
+        "prefix": "",
         "body": "statistics.pvariance(${1:data})$0",
         "description": "statistics.pvariance \u00b7 call"
     },
     "call_statistics_pstdev": {
         "scope": "python",
-        "prefix": "call_statistics_pstdev",
+        "prefix": "",
         "body": "statistics.pstdev(${1:data})$0",
         "description": "statistics.pstdev \u00b7 call"
     },
     "call_statistics_quantiles": {
         "scope": "python",
-        "prefix": "call_statistics_quantiles",
+        "prefix": "",
         "body": "statistics.quantiles(${1:data})$0",
         "description": "statistics.quantiles \u00b7 call"
     },
     "call_statistics_correlation": {
         "scope": "python",
-        "prefix": "call_statistics_correlation",
+        "prefix": "",
         "body": "statistics.correlation(${1:x}, ${2:y})$0",
         "description": "statistics.correlation \u00b7 call"
     },
     "call_statistics_covariance": {
         "scope": "python",
-        "prefix": "call_statistics_covariance",
+        "prefix": "",
         "body": "statistics.covariance(${1:x}, ${2:y})$0",
         "description": "statistics.covariance \u00b7 call"
     },
     "call_statistics_linear_regression": {
         "scope": "python",
-        "prefix": "call_statistics_linear_regression",
+        "prefix": "",
         "body": "statistics.linear_regression(${1:x}, ${2:y})$0",
         "description": "statistics.linear_regression \u00b7 call"
     },
@@ -1561,595 +1561,595 @@
     },
     "call_sns_scatterplot": {
         "scope": "python",
-        "prefix": "call_sns_scatterplot",
+        "prefix": "",
         "body": "sns.scatterplot(data=${1:df}, x=\"${2:x_column}\", y=\"${3:y_column}\")$0",
         "description": "sns.scatterplot \u00b7 plot DataFrame columns"
     },
     "call_sns_lineplot": {
         "scope": "python",
-        "prefix": "call_sns_lineplot",
+        "prefix": "",
         "body": "sns.lineplot()$0",
         "description": "sns.lineplot \u00b7 call"
     },
     "call_sns_relplot": {
         "scope": "python",
-        "prefix": "call_sns_relplot",
+        "prefix": "",
         "body": "sns.relplot()$0",
         "description": "sns.relplot \u00b7 call"
     },
     "call_sns_histplot": {
         "scope": "python",
-        "prefix": "call_sns_histplot",
+        "prefix": "",
         "body": "sns.histplot(data=${1:df}, x=\"${2:column_name}\", bins=${3:20})$0",
         "description": "sns.histplot \u00b7 distribution of a column"
     },
     "call_sns_boxplot": {
         "scope": "python",
-        "prefix": "call_sns_boxplot",
+        "prefix": "",
         "body": "sns.boxplot(data=${1:df}, x=\"${2:group_column}\", y=\"${3:value_column}\")$0",
         "description": "sns.boxplot \u00b7 compare groups"
     },
     "call_sns_barplot": {
         "scope": "python",
-        "prefix": "call_sns_barplot",
+        "prefix": "",
         "body": "sns.barplot()$0",
         "description": "sns.barplot \u00b7 call"
     },
     "call_sns_countplot": {
         "scope": "python",
-        "prefix": "call_sns_countplot",
+        "prefix": "",
         "body": "sns.countplot()$0",
         "description": "sns.countplot \u00b7 call"
     },
     "call_sns_heatmap": {
         "scope": "python",
-        "prefix": "call_sns_heatmap",
+        "prefix": "",
         "body": "sns.heatmap(${1:data})$0",
         "description": "sns.heatmap \u00b7 call"
     },
     "call_sns_pairplot": {
         "scope": "python",
-        "prefix": "call_sns_pairplot",
+        "prefix": "",
         "body": "sns.pairplot(${1:data})$0",
         "description": "sns.pairplot \u00b7 call"
     },
     "call_sns_violinplot": {
         "scope": "python",
-        "prefix": "call_sns_violinplot",
+        "prefix": "",
         "body": "sns.violinplot()$0",
         "description": "sns.violinplot \u00b7 call"
     },
     "call_sns_kdeplot": {
         "scope": "python",
-        "prefix": "call_sns_kdeplot",
+        "prefix": "",
         "body": "sns.kdeplot()$0",
         "description": "sns.kdeplot \u00b7 call"
     },
     "call_sns_regplot": {
         "scope": "python",
-        "prefix": "call_sns_regplot",
+        "prefix": "",
         "body": "sns.regplot()$0",
         "description": "sns.regplot \u00b7 call"
     },
     "call_sns_set_theme": {
         "scope": "python",
-        "prefix": "call_sns_set_theme",
+        "prefix": "",
         "body": "sns.set_theme()$0",
         "description": "sns.set_theme \u00b7 call"
     },
     "call_sns_despine": {
         "scope": "python",
-        "prefix": "call_sns_despine",
+        "prefix": "",
         "body": "sns.despine()$0",
         "description": "sns.despine \u00b7 call"
     },
     "call_stats_pearsonr": {
         "scope": "python",
-        "prefix": "call_stats_pearsonr",
+        "prefix": "",
         "body": "stats.pearsonr(${1:x}, ${2:y})$0",
         "description": "stats.pearsonr \u00b7 call"
     },
     "call_stats_spearmanr": {
         "scope": "python",
-        "prefix": "call_stats_spearmanr",
+        "prefix": "",
         "body": "stats.spearmanr(${1:a})$0",
         "description": "stats.spearmanr \u00b7 call"
     },
     "call_stats_ttest_ind": {
         "scope": "python",
-        "prefix": "call_stats_ttest_ind",
+        "prefix": "",
         "body": "stats.ttest_ind(${1:a}, ${2:b})$0",
         "description": "stats.ttest_ind \u00b7 call"
     },
     "call_stats_ttest_rel": {
         "scope": "python",
-        "prefix": "call_stats_ttest_rel",
+        "prefix": "",
         "body": "stats.ttest_rel(${1:a}, ${2:b})$0",
         "description": "stats.ttest_rel \u00b7 call"
     },
     "call_stats_ttest_1samp": {
         "scope": "python",
-        "prefix": "call_stats_ttest_1samp",
+        "prefix": "",
         "body": "stats.ttest_1samp(${1:a}, ${2:popmean})$0",
         "description": "stats.ttest_1samp \u00b7 call"
     },
     "call_stats_chi2_contingency": {
         "scope": "python",
-        "prefix": "call_stats_chi2_contingency",
+        "prefix": "",
         "body": "stats.chi2_contingency(${1:observed})$0",
         "description": "stats.chi2_contingency \u00b7 call"
     },
     "call_stats_shapiro": {
         "scope": "python",
-        "prefix": "call_stats_shapiro",
+        "prefix": "",
         "body": "stats.shapiro(${1:x})$0",
         "description": "stats.shapiro \u00b7 call"
     },
     "call_stats_levene": {
         "scope": "python",
-        "prefix": "call_stats_levene",
+        "prefix": "",
         "body": "stats.levene(${1:samples})$0",
         "description": "stats.levene \u00b7 call"
     },
     "call_stats_mannwhitneyu": {
         "scope": "python",
-        "prefix": "call_stats_mannwhitneyu",
+        "prefix": "",
         "body": "stats.mannwhitneyu(${1:x}, ${2:y})$0",
         "description": "stats.mannwhitneyu \u00b7 call"
     },
     "call_stats_f_oneway": {
         "scope": "python",
-        "prefix": "call_stats_f_oneway",
+        "prefix": "",
         "body": "stats.f_oneway(${1:samples})$0",
         "description": "stats.f_oneway \u00b7 call"
     },
     "call_stats_zscore": {
         "scope": "python",
-        "prefix": "call_stats_zscore",
+        "prefix": "",
         "body": "stats.zscore(${1:a})$0",
         "description": "stats.zscore \u00b7 call"
     },
     "call_stats_describe": {
         "scope": "python",
-        "prefix": "call_stats_describe",
+        "prefix": "",
         "body": "stats.describe(${1:a})$0",
         "description": "stats.describe \u00b7 call"
     },
     "call_stats_linregress": {
         "scope": "python",
-        "prefix": "call_stats_linregress",
+        "prefix": "",
         "body": "stats.linregress(${1:x}, ${2:y})$0",
         "description": "stats.linregress \u00b7 call"
     },
     "call_model_selection_train_test_split": {
         "scope": "python",
-        "prefix": "call_model_selection_train_test_split",
+        "prefix": "",
         "body": "model_selection.train_test_split(${1:array})$0",
         "description": "model_selection.train_test_split \u00b7 call"
     },
     "call_model_selection_cross_val_score": {
         "scope": "python",
-        "prefix": "call_model_selection_cross_val_score",
+        "prefix": "",
         "body": "model_selection.cross_val_score(${1:estimator}, ${2:X})$0",
         "description": "model_selection.cross_val_score \u00b7 call"
     },
     "call_model_selection_cross_validate": {
         "scope": "python",
-        "prefix": "call_model_selection_cross_validate",
+        "prefix": "",
         "body": "model_selection.cross_validate(${1:estimator}, ${2:X})$0",
         "description": "model_selection.cross_validate \u00b7 call"
     },
     "call_model_selection_kfold": {
         "scope": "python",
-        "prefix": "call_model_selection_kfold",
+        "prefix": "",
         "body": "model_selection.KFold()$0",
         "description": "model_selection.KFold \u00b7 call"
     },
     "call_model_selection_stratifiedkfold": {
         "scope": "python",
-        "prefix": "call_model_selection_stratifiedkfold",
+        "prefix": "",
         "body": "model_selection.StratifiedKFold()$0",
         "description": "model_selection.StratifiedKFold \u00b7 call"
     },
     "call_model_selection_gridsearchcv": {
         "scope": "python",
-        "prefix": "call_model_selection_gridsearchcv",
+        "prefix": "",
         "body": "model_selection.GridSearchCV(${1:estimator}, ${2:param_grid})$0",
         "description": "model_selection.GridSearchCV \u00b7 call"
     },
     "call_model_selection_randomizedsearchcv": {
         "scope": "python",
-        "prefix": "call_model_selection_randomizedsearchcv",
+        "prefix": "",
         "body": "model_selection.RandomizedSearchCV(${1:estimator}, ${2:param_distributions})$0",
         "description": "model_selection.RandomizedSearchCV \u00b7 call"
     },
     "call_metrics_accuracy_score": {
         "scope": "python",
-        "prefix": "call_metrics_accuracy_score",
+        "prefix": "",
         "body": "metrics.accuracy_score(${1:y_true}, ${2:y_pred})$0",
         "description": "metrics.accuracy_score \u00b7 call"
     },
     "call_metrics_precision_score": {
         "scope": "python",
-        "prefix": "call_metrics_precision_score",
+        "prefix": "",
         "body": "metrics.precision_score(${1:y_true}, ${2:y_pred})$0",
         "description": "metrics.precision_score \u00b7 call"
     },
     "call_metrics_recall_score": {
         "scope": "python",
-        "prefix": "call_metrics_recall_score",
+        "prefix": "",
         "body": "metrics.recall_score(${1:y_true}, ${2:y_pred})$0",
         "description": "metrics.recall_score \u00b7 call"
     },
     "call_metrics_f1_score": {
         "scope": "python",
-        "prefix": "call_metrics_f1_score",
+        "prefix": "",
         "body": "metrics.f1_score(${1:y_true}, ${2:y_pred})$0",
         "description": "metrics.f1_score \u00b7 call"
     },
     "call_metrics_classification_report": {
         "scope": "python",
-        "prefix": "call_metrics_classification_report",
+        "prefix": "",
         "body": "metrics.classification_report(${1:y_true}, ${2:y_pred})$0",
         "description": "metrics.classification_report \u00b7 call"
     },
     "call_metrics_confusion_matrix": {
         "scope": "python",
-        "prefix": "call_metrics_confusion_matrix",
+        "prefix": "",
         "body": "metrics.confusion_matrix(${1:y_true}, ${2:y_pred})$0",
         "description": "metrics.confusion_matrix \u00b7 call"
     },
     "call_metrics_mean_squared_error": {
         "scope": "python",
-        "prefix": "call_metrics_mean_squared_error",
+        "prefix": "",
         "body": "metrics.mean_squared_error(${1:y_true}, ${2:y_pred})$0",
         "description": "metrics.mean_squared_error \u00b7 call"
     },
     "call_metrics_mean_absolute_error": {
         "scope": "python",
-        "prefix": "call_metrics_mean_absolute_error",
+        "prefix": "",
         "body": "metrics.mean_absolute_error(${1:y_true}, ${2:y_pred})$0",
         "description": "metrics.mean_absolute_error \u00b7 call"
     },
     "call_metrics_r2_score": {
         "scope": "python",
-        "prefix": "call_metrics_r2_score",
+        "prefix": "",
         "body": "metrics.r2_score(${1:y_true}, ${2:y_pred})$0",
         "description": "metrics.r2_score \u00b7 call"
     },
     "call_metrics_roc_auc_score": {
         "scope": "python",
-        "prefix": "call_metrics_roc_auc_score",
+        "prefix": "",
         "body": "metrics.roc_auc_score(${1:y_true}, ${2:y_score})$0",
         "description": "metrics.roc_auc_score \u00b7 call"
     },
     "call_preprocessing_standardscaler": {
         "scope": "python",
-        "prefix": "call_preprocessing_standardscaler",
+        "prefix": "",
         "body": "preprocessing.StandardScaler()$0",
         "description": "preprocessing.StandardScaler \u00b7 call"
     },
     "call_preprocessing_minmaxscaler": {
         "scope": "python",
-        "prefix": "call_preprocessing_minmaxscaler",
+        "prefix": "",
         "body": "preprocessing.MinMaxScaler()$0",
         "description": "preprocessing.MinMaxScaler \u00b7 call"
     },
     "call_preprocessing_onehotencoder": {
         "scope": "python",
-        "prefix": "call_preprocessing_onehotencoder",
+        "prefix": "",
         "body": "preprocessing.OneHotEncoder()$0",
         "description": "preprocessing.OneHotEncoder \u00b7 call"
     },
     "call_preprocessing_polynomialfeatures": {
         "scope": "python",
-        "prefix": "call_preprocessing_polynomialfeatures",
+        "prefix": "",
         "body": "preprocessing.PolynomialFeatures()$0",
         "description": "preprocessing.PolynomialFeatures \u00b7 call"
     },
     "call_linear_model_linearregression": {
         "scope": "python",
-        "prefix": "call_linear_model_linearregression",
+        "prefix": "",
         "body": "linear_model.LinearRegression()$0",
         "description": "linear_model.LinearRegression \u00b7 call"
     },
     "call_linear_model_logisticregression": {
         "scope": "python",
-        "prefix": "call_linear_model_logisticregression",
+        "prefix": "",
         "body": "linear_model.LogisticRegression()$0",
         "description": "linear_model.LogisticRegression \u00b7 call"
     },
     "call_linear_model_ridge": {
         "scope": "python",
-        "prefix": "call_linear_model_ridge",
+        "prefix": "",
         "body": "linear_model.Ridge()$0",
         "description": "linear_model.Ridge \u00b7 call"
     },
     "call_linear_model_lasso": {
         "scope": "python",
-        "prefix": "call_linear_model_lasso",
+        "prefix": "",
         "body": "linear_model.Lasso()$0",
         "description": "linear_model.Lasso \u00b7 call"
     },
     "call_ensemble_randomforestclassifier": {
         "scope": "python",
-        "prefix": "call_ensemble_randomforestclassifier",
+        "prefix": "",
         "body": "ensemble.RandomForestClassifier()$0",
         "description": "ensemble.RandomForestClassifier \u00b7 call"
     },
     "call_ensemble_randomforestregressor": {
         "scope": "python",
-        "prefix": "call_ensemble_randomforestregressor",
+        "prefix": "",
         "body": "ensemble.RandomForestRegressor()$0",
         "description": "ensemble.RandomForestRegressor \u00b7 call"
     },
     "call_ensemble_gradientboostingclassifier": {
         "scope": "python",
-        "prefix": "call_ensemble_gradientboostingclassifier",
+        "prefix": "",
         "body": "ensemble.GradientBoostingClassifier()$0",
         "description": "ensemble.GradientBoostingClassifier \u00b7 call"
     },
     "call_pipeline_pipeline": {
         "scope": "python",
-        "prefix": "call_pipeline_pipeline",
+        "prefix": "",
         "body": "pipeline.Pipeline(${1:steps})$0",
         "description": "pipeline.Pipeline \u00b7 call"
     },
     "call_pipeline_make_pipeline": {
         "scope": "python",
-        "prefix": "call_pipeline_make_pipeline",
+        "prefix": "",
         "body": "pipeline.make_pipeline(${1:step})$0",
         "description": "pipeline.make_pipeline \u00b7 call"
     },
     "call_compose_columntransformer": {
         "scope": "python",
-        "prefix": "call_compose_columntransformer",
+        "prefix": "",
         "body": "compose.ColumnTransformer(${1:transformers})$0",
         "description": "compose.ColumnTransformer \u00b7 call"
     },
     "call_compose_make_column_transformer": {
         "scope": "python",
-        "prefix": "call_compose_make_column_transformer",
+        "prefix": "",
         "body": "compose.make_column_transformer(${1:transformers})$0",
         "description": "compose.make_column_transformer \u00b7 call"
     },
     "call_smf_ols": {
         "scope": "python",
-        "prefix": "call_smf_ols",
+        "prefix": "",
         "body": "smf.ols(\"${1:target ~ predictor}\", ${2:df})$0",
         "description": "smf.ols \u00b7 fit from a formula"
     },
     "call_smf_logit": {
         "scope": "python",
-        "prefix": "call_smf_logit",
+        "prefix": "",
         "body": "smf.logit(\"${1:target ~ predictor}\", ${2:data}, ${3:args})$0",
         "description": "smf.logit \u00b7 call"
     },
     "call_smf_glm": {
         "scope": "python",
-        "prefix": "call_smf_glm",
+        "prefix": "",
         "body": "smf.glm(\"${1:target ~ predictor}\", ${2:data}, ${3:args})$0",
         "description": "smf.glm \u00b7 call"
     },
     "call_sm_ols": {
         "scope": "python",
-        "prefix": "call_sm_ols",
+        "prefix": "",
         "body": "sm.OLS(${1:endog}, ${2:exog})$0",
         "description": "sm.OLS \u00b7 call"
     },
     "call_sm_logit": {
         "scope": "python",
-        "prefix": "call_sm_logit",
+        "prefix": "",
         "body": "sm.Logit(${1:endog}, ${2:exog})$0",
         "description": "sm.Logit \u00b7 call"
     },
     "call_sm_glm": {
         "scope": "python",
-        "prefix": "call_sm_glm",
+        "prefix": "",
         "body": "sm.GLM(${1:endog}, ${2:exog})$0",
         "description": "sm.GLM \u00b7 call"
     },
     "call_sm_add_constant": {
         "scope": "python",
-        "prefix": "call_sm_add_constant",
+        "prefix": "",
         "body": "sm.add_constant(${1:data})$0",
         "description": "sm.add_constant \u00b7 call"
     },
     "call_plotter_line": {
         "scope": "python",
-        "prefix": "call_plotter_line",
+        "prefix": "",
         "body": "plotter.line()$0",
         "description": "plotter.line \u00b7 call"
     },
     "call_plotter_box": {
         "scope": "python",
-        "prefix": "call_plotter_box",
+        "prefix": "",
         "body": "plotter.box()$0",
         "description": "plotter.box \u00b7 call"
     },
     "call_plotter_scatter": {
         "scope": "python",
-        "prefix": "call_plotter_scatter",
+        "prefix": "",
         "body": "plotter.scatter(${1:x}, ${2:y})$0",
         "description": "plotter.scatter \u00b7 call"
     },
     "call_plotter_hist": {
         "scope": "python",
-        "prefix": "call_plotter_hist",
+        "prefix": "",
         "body": "plotter.hist()$0",
         "description": "plotter.hist \u00b7 call"
     },
     "call_plotter_bar": {
         "scope": "python",
-        "prefix": "call_plotter_bar",
+        "prefix": "",
         "body": "plotter.bar()$0",
         "description": "plotter.bar \u00b7 call"
     },
     "call_plotter_barh": {
         "scope": "python",
-        "prefix": "call_plotter_barh",
+        "prefix": "",
         "body": "plotter.barh()$0",
         "description": "plotter.barh \u00b7 call"
     },
     "call_plotter_pie": {
         "scope": "python",
-        "prefix": "call_plotter_pie",
+        "prefix": "",
         "body": "plotter.pie()$0",
         "description": "plotter.pie \u00b7 call"
     },
     "call_index_get_indexer": {
         "scope": "python",
-        "prefix": "call_index_get_indexer",
+        "prefix": "",
         "body": "index.get_indexer(${1:target})$0",
         "description": "index.get_indexer \u00b7 call"
     },
     "call_index_equals": {
         "scope": "python",
-        "prefix": "call_index_equals",
+        "prefix": "",
         "body": "index.equals(${1:other})$0",
         "description": "index.equals \u00b7 call"
     },
     "call_index_reindex": {
         "scope": "python",
-        "prefix": "call_index_reindex",
+        "prefix": "",
         "body": "index.reindex(${1:target})$0",
         "description": "index.reindex \u00b7 call"
     },
     "call_model_fit": {
         "scope": "python",
-        "prefix": "call_model_fit",
+        "prefix": "",
         "body": "model.fit(${1:X}, ${2:y})$0",
         "description": "model.fit \u00b7 call"
     },
     "call_model_predict": {
         "scope": "python",
-        "prefix": "call_model_predict",
+        "prefix": "",
         "body": "model.predict(${1:X})$0",
         "description": "model.predict \u00b7 call"
     },
     "call_model_score": {
         "scope": "python",
-        "prefix": "call_model_score",
+        "prefix": "",
         "body": "model.score(${1:X}, ${2:y})$0",
         "description": "model.score \u00b7 call"
     },
     "call_classifier_fit": {
         "scope": "python",
-        "prefix": "call_classifier_fit",
+        "prefix": "",
         "body": "classifier.fit(${1:X}, ${2:y})$0",
         "description": "classifier.fit \u00b7 call"
     },
     "call_classifier_predict": {
         "scope": "python",
-        "prefix": "call_classifier_predict",
+        "prefix": "",
         "body": "classifier.predict(${1:X})$0",
         "description": "classifier.predict \u00b7 call"
     },
     "call_classifier_predict_proba": {
         "scope": "python",
-        "prefix": "call_classifier_predict_proba",
+        "prefix": "",
         "body": "classifier.predict_proba(${1:X})$0",
         "description": "classifier.predict_proba \u00b7 call"
     },
     "call_classifier_score": {
         "scope": "python",
-        "prefix": "call_classifier_score",
+        "prefix": "",
         "body": "classifier.score(${1:X}, ${2:y})$0",
         "description": "classifier.score \u00b7 call"
     },
     "call_pathlib_path": {
         "scope": "python",
-        "prefix": "call_pathlib_path",
+        "prefix": "",
         "body": "pathlib.Path(\"${1:path}\")$0",
         "description": "pathlib.Path \u00b7 call"
     },
     "call_IPython_display_display": {
         "scope": "python",
-        "prefix": "call_IPython_display_display",
+        "prefix": "",
         "body": "IPython.display.display(${1:value})$0",
         "description": "IPython.display.display \u00b7 call"
     },
     "call_file_read": {
         "scope": "python",
-        "prefix": "call_file_read",
+        "prefix": "",
         "body": "file.read()$0",
         "description": "file.read \u00b7 call"
     },
     "call_file_seek": {
         "scope": "python",
-        "prefix": "call_file_seek",
+        "prefix": "",
         "body": "file.seek(${1:0})$0",
         "description": "file.seek \u00b7 call"
     },
     "call_file_write": {
         "scope": "python",
-        "prefix": "call_file_write",
+        "prefix": "",
         "body": "file.write(${1:text})$0",
         "description": "file.write \u00b7 call"
     },
     "call_buffer_read": {
         "scope": "python",
-        "prefix": "call_buffer_read",
+        "prefix": "",
         "body": "buffer.read()$0",
         "description": "buffer.read \u00b7 call"
     },
     "call_buffer_seek": {
         "scope": "python",
-        "prefix": "call_buffer_seek",
+        "prefix": "",
         "body": "buffer.seek(${1:0})$0",
         "description": "buffer.seek \u00b7 call"
     },
     "call_buffer_write": {
         "scope": "python",
-        "prefix": "call_buffer_write",
+        "prefix": "",
         "body": "buffer.write(${1:b})$0",
         "description": "buffer.write \u00b7 call"
     },
     "call_buffer_getvalue": {
         "scope": "python",
-        "prefix": "call_buffer_getvalue",
+        "prefix": "",
         "body": "buffer.getvalue()$0",
         "description": "buffer.getvalue \u00b7 call"
     },
     "call_Path_is_file": {
         "scope": "python",
-        "prefix": "call_Path_is_file",
+        "prefix": "",
         "body": "Path.is_file()$0",
         "description": "Path.is_file \u00b7 call"
     },
     "call_Path_exists": {
         "scope": "python",
-        "prefix": "call_Path_exists",
+        "prefix": "",
         "body": "Path.exists()$0",
         "description": "Path.exists \u00b7 call"
     },
     "call_Path_resolve": {
         "scope": "python",
-        "prefix": "call_Path_resolve",
+        "prefix": "",
         "body": "Path.resolve()$0",
         "description": "Path.resolve \u00b7 call"
     },
     "call_Path_read_text": {
         "scope": "python",
-        "prefix": "call_Path_read_text",
+        "prefix": "",
         "body": "Path.read_text()$0",
         "description": "Path.read_text \u00b7 call"
     },
     "call_Path_write_text": {
         "scope": "python",
-        "prefix": "call_Path_write_text",
+        "prefix": "",
         "body": "Path.write_text(${1:data})$0",
         "description": "Path.write_text \u00b7 call"
     },
     "call_Path_mkdir": {
         "scope": "python",
-        "prefix": "call_Path_mkdir",
+        "prefix": "",
         "body": "Path.mkdir()$0",
         "description": "Path.mkdir \u00b7 call"
     },
     "call_Path_glob": {
         "scope": "python",
-        "prefix": "call_Path_glob",
+        "prefix": "",
         "body": "Path.glob(${1:pattern})$0",
         "description": "Path.glob \u00b7 call"
     },
@@ -2575,85 +2575,85 @@
     },
     "call_math_ceil": {
         "scope": "python",
-        "prefix": "call_math_ceil",
+        "prefix": "",
         "body": "math.ceil(${1:x})$0",
         "description": "math.ceil \u00b7 call"
     },
     "call_math_floor": {
         "scope": "python",
-        "prefix": "call_math_floor",
+        "prefix": "",
         "body": "math.floor(${1:x})$0",
         "description": "math.floor \u00b7 call"
     },
     "call_math_isfinite": {
         "scope": "python",
-        "prefix": "call_math_isfinite",
+        "prefix": "",
         "body": "math.isfinite(${1:x})$0",
         "description": "math.isfinite \u00b7 call"
     },
     "call_math_isclose": {
         "scope": "python",
-        "prefix": "call_math_isclose",
+        "prefix": "",
         "body": "math.isclose(${1:a}, ${2:b})$0",
         "description": "math.isclose \u00b7 call"
     },
     "call_math_sqrt": {
         "scope": "python",
-        "prefix": "call_math_sqrt",
+        "prefix": "",
         "body": "math.sqrt(${1:x})$0",
         "description": "math.sqrt \u00b7 call"
     },
     "call_math_sin": {
         "scope": "python",
-        "prefix": "call_math_sin",
+        "prefix": "",
         "body": "math.sin(${1:x})$0",
         "description": "math.sin \u00b7 call"
     },
     "call_math_cos": {
         "scope": "python",
-        "prefix": "call_math_cos",
+        "prefix": "",
         "body": "math.cos(${1:x})$0",
         "description": "math.cos \u00b7 call"
     },
     "call_math_radians": {
         "scope": "python",
-        "prefix": "call_math_radians",
+        "prefix": "",
         "body": "math.radians(${1:x})$0",
         "description": "math.radians \u00b7 call"
     },
     "call_math_exp": {
         "scope": "python",
-        "prefix": "call_math_exp",
+        "prefix": "",
         "body": "math.exp(${1:x})$0",
         "description": "math.exp \u00b7 call"
     },
     "call_math_factorial": {
         "scope": "python",
-        "prefix": "call_math_factorial",
+        "prefix": "",
         "body": "math.factorial(${1:n})$0",
         "description": "math.factorial \u00b7 call"
     },
     "call_copy_copy": {
         "scope": "python",
-        "prefix": "call_copy_copy",
+        "prefix": "",
         "body": "copy.copy(${1:x})$0",
         "description": "copy.copy \u00b7 call"
     },
     "call_copy_deepcopy": {
         "scope": "python",
-        "prefix": "call_copy_deepcopy",
+        "prefix": "",
         "body": "copy.deepcopy(${1:x})$0",
         "description": "copy.deepcopy \u00b7 call"
     },
     "call_io_stringio": {
         "scope": "python",
-        "prefix": "call_io_stringio",
+        "prefix": "",
         "body": "io.StringIO(${1:initial_value})$0",
         "description": "io.StringIO \u00b7 call"
     },
     "call_io_bytesio": {
         "scope": "python",
-        "prefix": "call_io_bytesio",
+        "prefix": "",
         "body": "io.BytesIO(${1:initial_bytes})$0",
         "description": "io.BytesIO \u00b7 call"
     },

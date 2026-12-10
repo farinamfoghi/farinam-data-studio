@@ -12,7 +12,7 @@
         "scope": "python"
     },
     "dsstyle": {
-        "prefix": "dsstyle",
+        "prefix": "",
         "description": "Apply the notebook chart palette for this Python session. Run dsstart first.",
         "body": [
             "sns.set_theme(",
@@ -37,7 +37,7 @@
         "scope": "python"
     },
     "dsresetstyle": {
-        "prefix": "dsresetstyle",
+        "prefix": "",
         "description": "Restore Matplotlib defaults for this Python session.",
         "body": [
             "plt.rcdefaults()",
@@ -46,7 +46,7 @@
         "scope": "python"
     },
     "nprng": {
-        "prefix": "nprng",
+        "prefix": "",
         "description": "Draw reproducible random numbers. Change mean, spread, and sample size.",
         "body": [
             "rng = np.random.default_rng(${1:42})",
@@ -56,7 +56,7 @@
         "scope": "python"
     },
     "npreshape": {
-        "prefix": "npreshape",
+        "prefix": "",
         "description": "Reshape an array. Keep the total number of elements. -1 infers a dimension.",
         "body": [
             "${1:values}.reshape(${2:-1}, ${3:2})",
@@ -65,7 +65,7 @@
         "scope": "python"
     },
     "npmask": {
-        "prefix": "npmask",
+        "prefix": "",
         "description": "Keep array values that pass a condition.",
         "body": [
             "mask = ${1:values} > ${2:0}",
@@ -75,7 +75,7 @@
         "scope": "python"
     },
     "npquantile": {
-        "prefix": "npquantile",
+        "prefix": "",
         "description": "Find quartiles. Percentiles are written here as fractions from 0 to 1.",
         "body": [
             "np.quantile(${1:values}, [0.25, 0.5, 0.75])",
@@ -84,7 +84,7 @@
         "scope": "python"
     },
     "npwhere": {
-        "prefix": "npwhere",
+        "prefix": "",
         "description": "Choose a value for true and another for false.",
         "body": [
             "np.where(${1:values} > ${2:0}, ${3:1}, ${4:0})",
@@ -93,7 +93,7 @@
         "scope": "python"
     },
     "npstack": {
-        "prefix": "npstack",
+        "prefix": "",
         "description": "Stack arrays with the same shape along a new axis.",
         "body": [
             "np.stack([${1:first}, ${2:second}], axis=${3:0})",
@@ -102,7 +102,7 @@
         "scope": "python"
     },
     "pdxlsx": {
-        "prefix": "pdxlsx",
+        "prefix": "",
         "description": "Read an Excel sheet. Use an index or a quoted sheet name.",
         "body": [
             "df = pd.read_excel(\"${1:data.xlsx}\", sheet_name=${2:0})",
@@ -112,7 +112,7 @@
         "scope": "python"
     },
     "pdprofile": {
-        "prefix": "pdprofile",
+        "prefix": "",
         "description": "Summarize types, missing values, and unique values per column.",
         "body": [
             "pd.DataFrame({",
@@ -126,7 +126,7 @@
         "scope": "python"
     },
     "pdgroupagg": {
-        "prefix": "pdgroupagg",
+        "prefix": "",
         "description": "Summarize a numeric column for each group. Choose both column names.",
         "body": [
             "${1:df}.groupby(\"${2:Region}\", dropna=False).agg(",
@@ -171,7 +171,7 @@
         "scope": "python"
     },
     "snshist": {
-        "prefix": "snshist",
+        "prefix": "",
         "description": "See the distribution of a numeric column.",
         "body": [
             "fig, ax = plt.subplots(figsize=(8, 4), layout=\"constrained\")",
@@ -183,7 +183,7 @@
         "scope": "python"
     },
     "snsbox": {
-        "prefix": "snsbox",
+        "prefix": "",
         "description": "Compare the spread of a numeric column across groups.",
         "body": [
             "fig, ax = plt.subplots(figsize=(8, 4), layout=\"constrained\")",
@@ -195,7 +195,7 @@
         "scope": "python"
     },
     "snsrel": {
-        "prefix": "snsrel",
+        "prefix": "",
         "description": "Plot two numeric columns and color by a third column.",
         "body": [
             "fig, ax = plt.subplots(figsize=(8, 4), layout=\"constrained\")",
@@ -207,7 +207,7 @@
         "scope": "python"
     },
     "snscorr": {
-        "prefix": "snscorr",
+        "prefix": "",
         "description": "Show correlations between numeric columns on a fixed scale from -1 to 1.",
         "body": [
             "fig, ax = plt.subplots(figsize=(7, 5), layout=\"constrained\")",
@@ -220,7 +220,7 @@
         "scope": "python"
     },
     "sppearson": {
-        "prefix": "sppearson",
+        "prefix": "",
         "description": "Measure linear association between two numeric arrays. Handle missing pairs first.",
         "body": [
             "from scipy import stats",
@@ -232,7 +232,7 @@
         "scope": "python"
     },
     "spspearman": {
-        "prefix": "spspearman",
+        "prefix": "",
         "description": "Measure rank association between two numeric arrays. Omit missing pairs.",
         "body": [
             "from scipy import stats",
@@ -244,7 +244,7 @@
         "scope": "python"
     },
     "pxscatter": {
-        "prefix": "pxscatter",
+        "prefix": "",
         "description": "Create an interactive scatter chart with hover and zoom.",
         "body": [
             "import plotly.express as px",
@@ -256,7 +256,7 @@
         "scope": "python"
     },
     "pxline": {
-        "prefix": "pxline",
+        "prefix": "",
         "description": "Create an interactive line chart after sorting by date.",
         "body": [
             "import plotly.express as px",
@@ -268,7 +268,7 @@
         "scope": "python"
     },
     "skbaseline": {
-        "prefix": "skbaseline",
+        "prefix": "",
         "description": "Fit a median regression baseline on training data and measure test error.",
         "body": [
             "from sklearn.dummy import DummyRegressor",
@@ -282,7 +282,7 @@
         "scope": "python"
     },
     "smols": {
-        "prefix": "smols",
+        "prefix": "",
         "description": "Fit a simple OLS model. Select the outcome and predictors in the formula.",
         "body": [
             "import statsmodels.formula.api as smf",
@@ -294,7 +294,7 @@
         "scope": "python"
     },
     "dffunction": {
-        "prefix": "dffunction",
+        "prefix": "",
         "description": "Start a function with a known DataFrame input so methods can be suggested.",
         "body": [
             "import pandas as pd",

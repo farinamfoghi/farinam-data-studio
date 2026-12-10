@@ -72,6 +72,44 @@ def copy_if_missing(source: Path, destination: Path) -> None:
         shutil.copyfile(source, destination)
 
 
+def update_settings(path: Path, python: Path) -> None:
+    if not path.exists():
+        settings = json.loads((BUNDLE / "settings.json").read_text(encoding="utf-8"))
+        settings["python.defaultInterpreterPath"] = str(python)
+    else:
+        try:
+            settings = json.loads(path.read_text(encoding="utf-8"))
+        except json.JSONDecodeError:
+            print("Studio settings contain custom JSONC. Left unchanged; check python.analysis.autoImportCompletions.")
+            return
+        if settings.get("python.analysis.autoImportCompletions") is False:
+            return
+        settings["python.analysis.autoImportCompletions"] = False
+    write_json(path, settings)
+
+
+def update_snippet(source: Path, target: Path) -> None:
+    if not target.exists():
+        copy_if_missing(source, target)
+        return
+    try:
+        existing = json.loads(target.read_text(encoding="utf-8"))
+    except json.JSONDecodeError:
+        print(f"Custom snippet file left unchanged: {target.name}")
+        return
+    defaults = json.loads(source.read_text(encoding="utf-8"))
+    changed = False
+    for name, template in defaults.items():
+        current = existing.get(name)
+        if (isinstance(current, dict) and current.get("prefix") and template.get("prefix") == ""
+                and {key: value for key, value in current.items() if key != "prefix"} ==
+                    {key: value for key, value in template.items() if key != "prefix"}):
+            current["prefix"] = ""
+            changed = True
+    if changed:
+        write_json(target, existing)
+
+
 def write_launcher(root: Path) -> Path:
     bootstrap = root / "launch.py"
     if bootstrap != Path(__file__).resolve():
@@ -113,14 +151,10 @@ def install(root: Path, code: Path) -> Path:
                     "--only-binary=:all:", "-r", str(BUNDLE / "requirements.txt")], check=True)
 
     user = root / "vscode" / "User"
-    settings_file = user / "settings.json"
-    if not settings_file.exists():
-        settings = json.loads((BUNDLE / "settings.json").read_text(encoding="utf-8"))
-        settings["python.defaultInterpreterPath"] = str(python)
-        write_json(settings_file, settings)
+    update_settings(user / "settings.json", python)
     copy_if_missing(BUNDLE / "keybindings.json", user / "keybindings.json")
     for snippet in sorted((BUNDLE / "snippets").iterdir()):
-        copy_if_missing(snippet, user / "snippets" / snippet.name)
+        update_snippet(snippet, user / "snippets" / snippet.name)
 
     profile = root / "ipython" / "profile_default"
     (profile / "startup").mkdir(parents=True, exist_ok=True)

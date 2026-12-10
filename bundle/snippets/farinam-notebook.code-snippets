@@ -1,7 +1,7 @@
 {
     "Pandas table preview": {
         "scope": "python",
-        "prefix": "pdtable",
+        "prefix": "",
         "body": [
             "from IPython.display import display",
             "",
