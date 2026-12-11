@@ -17,42 +17,34 @@
         ],
         "description": "Preview a few rows as a readable table. Pick a DataFrame and row count."
     },
-    "Persian exercise": {
+    "Notebook exercise": {
         "scope": "markdown",
         "prefix": "mdexercise",
         "body": [
-            "## ${1:صورت تمرین}",
+            "## ${1:Exercise}",
             "",
-            "<div dir=\"rtl\" lang=\"fa\">",
+            "**Input** ${2:Data available}",
             "",
-            "**ورودی:** ${2:داده‌ای که داریم}",
+            "**Goal** ${3:What to find}",
             "",
-            "**هدف:** ${3:چیزی که باید پیدا کنیم}",
-            "",
-            "**راهنما:** ${4:یک سرنخ کوتاه}",
-            "",
-            "</div>",
+            "**Hint** ${4:A short hint}",
             "",
             "$0"
         ],
-        "description": "Right-to-left Persian exercise brief, with a Markdown heading for Outline."
+        "description": "Outline a notebook exercise with an input, goal, and hint."
     },
-    "Persian findings": {
+    "Notebook findings": {
         "scope": "markdown",
         "prefix": "mdresult",
         "body": [
-            "## ${1:نتیجه}",
+            "## ${1:Result}",
             "",
-            "<div dir=\"rtl\" lang=\"fa\">",
+            "**Finding** ${2:Main number or result}",
             "",
-            "**یافته:** ${2:عدد یا نتیجهٔ اصلی}",
-            "",
-            "**تفسیر:** ${3:این نتیجه چه معنایی دارد؟}",
-            "",
-            "</div>",
+            "**Interpretation** ${3:What the result means}",
             "",
             "$0"
         ],
-        "description": "Two prompt lines for an RTL Persian notebook finding."
+        "description": "Summarize a finding and explain what it means."
     }
 }

@@ -1,0 +1,61 @@
+# Install Farinam Data Studio
+
+This guide takes you from the release ZIP to your first running notebook. The screenshots show the macOS installation with Python 3.13.
+
+## 1. Download and extract the release
+
+Install [VS Code Desktop](https://code.visualstudio.com/download) and [Python 3.13](https://www.python.org/downloads/) first. Keep an internet connection for the initial download of extensions and libraries.
+
+Open [the latest GitHub release](https://github.com/farinamfoghi/farinam-data-studio/releases/latest). Under **Assets**, download the versioned file named `Farinam-Data-Studio-vX.Y.Z.zip`. Extract it and open the `Farinam-Data-Studio` folder. This folder contains both installers, the `bundle` directory, and the example notebook.
+
+![The extracted release folder containing Install on Mac.command, Install on Windows.cmd, install.py, bundle, and examples](images/01-extracted-package.png)
+
+## 2. Run the installer and locate the launcher
+
+| System | Installation | Launcher for later |
+| --- | --- | --- |
+| macOS | Double-click **Install on Mac.command**. You can also run `python3 install.py` in Terminal from the extracted folder. | `Open Data Studio.command` |
+| Windows | Double-click **Install on Windows.cmd**. You can also run `py -3 install.py` from that folder. | `Open Data Studio.cmd` |
+| Linux | Open a terminal in the extracted folder and run `python3 install.py`. | `open-data-studio.sh` |
+
+Wait for the installer to print **Farinam Data Studio by Farinam Foghi is installed**. It prints the launcher path and opens a Studio window. Keep the launcher for future sessions. Its window uses the Studio interpreter, extensions, and settings.
+
+![Recorded macOS installer output showing where to find the Studio launcher](images/02-install-complete.png)
+
+## 3. Open and run the example notebook
+
+In the Studio window, choose **File → Open File** and open `examples/first-notebook.ipynb` from the extracted release folder.
+
+1. Click **Select Kernel** at the top right of the notebook.
+2. Choose **Python (Farinam Data Studio)** if it appears. You can also choose **Python Environments** and select the interpreter inside your Studio installation folder. On macOS and Linux, its path ends in `python/bin/python`. On Windows, it ends in `python\Scripts\python.exe`.
+3. Select the first code cell and press **Shift+Enter**. When VS Code shows Workspace Trust, review the folder and continue if you trust its contents.
+
+![The VS Code kernel picker showing the Python 3.13 environment in the Studio installation folder](images/03-select-kernel.png)
+
+The first code cell creates a small sales DataFrame. Run the next cell to draw the chart.
+
+![The example notebook with executed cells, a sales table, and a revenue chart](images/04-first-notebook.png)
+
+## 4. Try the editing tools
+
+- **Column names.** After running the data cell, add a code cell and type `sales["re`. The completion list can offer `revenue` from the active DataFrame.
+- **Parameters.** In a code cell, type a Plotly call such as `px.bar(sales, x="region", ` and pause after the comma. As you add arguments, the menu suggests the remaining parameters.
+- **Table viewer.** Run the cell that displays `sales` and use **View data** in the notebook toolbar or **Open 'sales' in Data Wrangler** next to its output.
+
+![The notebook suggestion menu showing available Plotly Express keyword arguments after a comma](images/05-parameter-suggestions.png)
+
+## Use the extension in an existing VS Code setup
+
+Download the `.vsix` asset from [Releases](https://github.com/farinamfoghi/farinam-data-studio/releases/latest). Open **Extensions**, choose **More Actions (…)**, and select **Install from VSIX…**. Select the downloaded file. Point VS Code at a Python environment with Jedi and the libraries you use. The full Studio ZIP includes the environment, notebook settings, snippets, and live column completion for its kernel. [VS Code's extension installation guide](https://code.visualstudio.com/docs/configure/extensions/extension-marketplace#_install-from-a-vsix)
+
+## Troubleshooting
+
+| What you see | What to check |
+| --- | --- |
+| The macOS installer is blocked | In Terminal, switch to the extracted folder and run `python3 install.py`. |
+| The installer cannot find Python or VS Code | Check `python3 --version` on macOS or Linux, or `py -3 --version` on Windows. Verify that VS Code Desktop is installed. You can pass its CLI path using `--code`. |
+| Notebook imports are marked as missing | Select the Studio kernel again and run the data cell before typing a completion. |
+| You cannot find the Studio window | Open the launcher printed after installation. You can also rerun the installer script with `--open` from the extracted folder. |
+| You want to install to a different folder | Run the installer script with `--root "/path/to/your/studio"`. Use the same folder when updating or reopening from the script. |
+
+[Back to the project README](../README.md)

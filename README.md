@@ -1,32 +1,36 @@
 # Farinam Data Studio
 
-سازنده و صاحب حقوق بخش‌های اختصاصی پروژه **Farinam Foghi** است. شرایط استفاده و بازنشر در [فایل مجوز](LICENSE) آمده است.
+A ready-to-use VS Code environment for learning Python and exploring data in Jupyter. It sets up a separate Studio window with a Python environment, notebook tools, and context-aware suggestions.
 
-بستهٔ نصب VS Code برای کار با Python و Jupyter روی یک کامپیوتر تازه. آخرین بستهٔ ZIP از بخش [Releases](../../releases/latest) مخزن قابل دانلود است.
+[Download the full installer](https://github.com/farinamfoghi/farinam-data-studio/releases/latest) · [Illustrated setup guide](docs/installation.md) · [Practice notebook](examples/first-notebook.ipynb)
 
-## نصب
+![Farinam Data Studio showing a Python notebook with a Pandas table and a Plotly chart](docs/images/04-first-notebook.png)
 
-1. روی دستگاه مقصد VS Code Desktop و Python نصب باشند. Python 3.13 نسخهٔ آزمایش‌شده است. نصب اولیه برای دریافت کتابخانه‌ها و افزونه‌ها اینترنت می‌خواهد.
-2. ZIP را کامل باز کن. در مک فایل `Install on Mac.command` و در ویندوز فایل `Install on Windows.cmd` را اجرا کن. در لینوکس از ترمینال داخل پوشه، دستور `python3 install.py` را اجرا کن.
-3. بعد از نصب، پنجرهٔ Studio باز می‌شود. نصب‌کننده آدرس فایل **Open Data Studio** را نمایش می‌دهد. دفعات بعد همان فایل را باز کن و هر پوشه یا نوت‌بوکی را از داخل آن پنجره باز کن.
+## Get started
 
-اگر مک اجرای فایل دانلودشده را مسدود کرد، در Terminal از داخل پوشهٔ بازشده `python3 install.py` را اجرا کن. در ویندوز معادل آن `py -3 install.py` است. برای بازکردن بدون نصب مجدد، `--open` را به همان دستور اضافه کن. برای نصب در مسیر دلخواه از `--root` استفاده کن.
+1. Install [VS Code Desktop](https://code.visualstudio.com/download) and [Python 3.13](https://www.python.org/downloads/). The first installation downloads Python packages and VS Code extensions.
+2. Download the versioned Studio ZIP from [Releases](https://github.com/farinamfoghi/farinam-data-studio/releases/latest) and extract the whole archive.
+3. Run **Install on Mac.command** on macOS, **Install on Windows.cmd** on Windows, or `python3 install.py` from the extracted folder on Linux.
+4. In the Studio window, open `examples/first-notebook.ipynb` and select the Studio Python environment as its kernel. Run the first code cell with **Shift+Enter**.
 
-## چه چیزهایی نصب می‌شوند
+Open Studio again using the launcher path printed by the installer. The [illustrated guide](docs/installation.md) covers the operating system commands, the first notebook run, and the standalone VSIX.
 
-- محیط مستقل Python با Pandas، NumPy، Plotly، Matplotlib، Seaborn، SciPy، scikit-learn، Statsmodels و کتابخانه‌های لازم برای اجرای نوت‌بوک.
-- افزونه‌های Python، Pylance، Jupyter و Ruff، به‌همراه Notebook Pandas Assist، قالب‌ها، راهنمای کم‌رنگ پارامترها و فرمت‌بندی سلول با Shift+Enter.
-- پیشنهاد کلیدهای Plotly مثل `title_text`، `font_family` و `marker_line_color`. گزینه‌ها به همان دستور و نوع نمودار محدود می‌شوند. بعد از هر ویرگول، منو فقط گزینه‌های باقی‌مانده را می‌آورد. راهنمای کم‌رنگ فقط کنار نشانگر در جای خالی پارامتر دیده می‌شود و پس از اجرای سلول، تا ویرایش دوباره ظاهر نمی‌شود.
-- پیشنهاد پارامترهای Plotly Express مثل `color`، `hover_data` و `title` در ساخت نمودارهای پرخط مانند `px.bar(...)`. کرنل می‌تواند نام ستون‌ها را از DataFrame در `head(...)` یا `tail(...)` هم پیشنهاد بدهد.
-- پیشنهاد متدها و پارامترهای Pandas بر اساس نسخهٔ نصب‌شده و نوع جدول یا ستون. متدهای کتابخانه بعد از import پیشنهاد می‌شوند و قالب‌های دستی از Insert Snippet در دسترس‌اند.
-- پیشنهاد اعضا و پارامترهای NumPy از نسخهٔ نصب‌شده برای آرایه‌ها، توابع، متدها و زیرماژول‌ها. ورودی‌های ترتیبی در راهنمای کم‌رنگ بدون علامت مساوی دیده می‌شوند.
-- پیشنهاد نام متدها و گزینه‌های مرتبط Seaborn و Matplotlib، از جمله گزینه‌های محورهای حاصل از `subplots` در حلقه‌ها و تنظیمات رایج رسم و ذخیرهٔ نمودار.
-- پیشنهاد نام متد، پارامتر و مقدارهای معتبر برای ماژول‌های رایج Python و `statistics` و کتابخانه‌های SciPy، scikit-learn، Statsmodels، openpyxl، nbformat و IPython با توجه به نسخهٔ نصب‌شده و موقعیت نشانگر.
-- پیشنهاد مقدارهای معتبر برای گزینه‌های رایج، با توضیح کوتاه انگلیسی. برای نمونه `merge(how=...)`، `histplot(stat=...)`، `set_xscale(...)` و گزینه‌های نمودار در Plotly.
-- کرنل **Python (Farinam Data Studio)**. برای پیشنهاد نام واقعی ستون‌ها در نوت‌بوک، این کرنل را انتخاب و سلول سازندهٔ DataFrame را اجرا کن.
-- **View data** در نوار نوت‌بوک برای بازکردن DataFrame اجراشده در Data Wrangler. نمایش جدولی، مرتب‌سازی، فیلتر و خلاصهٔ ستون‌ها در حالت مشاهده در دسترس‌اند.
-- ظاهر Noctis Obscuro و آیکن‌ها. اگر JetBrains Mono یا Vazirmatn روی دستگاه نباشد، VS Code از فونت جایگزین استفاده می‌کند.
+## What you can do
 
-Studio تنظیمات، افزونه‌ها و Python خودش را نگه می‌دارد و قابلیت‌های AI در تنظیمات بسته خاموش‌اند. پنجرهٔ معمولی VS Code و محیط‌های Python قبلی طبق تنظیم خودشان باز می‌شوند. در نصب مجدد، بستهٔ افزونه و راهنمای کرنل به‌روز می‌شوند. قالب‌های کتابخانه‌ای که هنوز همان متن پیش‌فرض را دارند، به فهرست دستی Insert Snippet منتقل می‌شوند. سایر تنظیمات و قالب‌های سفارشی باقی می‌مانند.
+- Discover available methods and parameters while typing Pandas, NumPy, Plotly, Matplotlib, Seaborn, SciPy, scikit-learn, Statsmodels, and other supported APIs. The suggestions use the libraries in your Python environment.
+- See unused parameter names after a comma, available keyword values, and faint hints at the cursor. The hints disappear after the cell runs.
+- Pick a live DataFrame column in Pandas or a chart call after the data creation cell has run.
+- Inspect an executed DataFrame in **View data** with column summaries, sorting, and filtering in Data Wrangler.
+- Format and run a Python notebook cell with **Shift+Enter**. VS Code's **Insert Snippet** command also has templates for common operations.
 
-نصب و اجرای کرنل روی macOS و Python 3.13 آزمایش شده‌اند. مسیر نصب برای ویندوز و لینوکس آماده است و به آزمون روی همان سیستم‌ها نیاز دارد.
+The package installs a Jupyter kernel, Python and Jupyter extensions, Ruff, Data Wrangler, a dark theme, and the Farinam Data Studio Notebook Assist extension. Its completion engine uses local analysis. Generative AI features are disabled in the default Studio settings.
+
+The full installer and sample notebook were tested on macOS with Python 3.13. Windows and Linux installation instructions are provided for those platforms.
+
+## Preview or update
+
+If you already use Studio, extract the new ZIP and run the installer again. Use the same installation folder. The installer updates the bundled extension and stock snippets. Your custom snippet edits stay in place.
+
+## Author and license
+
+Created by **Farinam Foghi**. See [LICENSE](LICENSE) for use and redistribution terms and the bundled pandas-stubs license for its own terms.

@@ -2,7 +2,7 @@
     "pdloc": {
         "scope": "python",
         "prefix": "",
-        "description": "انتخاب ردیف و نام ستون با loc",
+        "description": "Select rows and column labels with loc.",
         "body": [
             "${1:df}.loc[${2::}, [${3:\"column\"}]]$0"
         ]
@@ -10,7 +10,7 @@
     "pdiloc": {
         "scope": "python",
         "prefix": "",
-        "description": "انتخاب ردیف و ستون با شمارهٔ موقعیت",
+        "description": "Select rows and columns by integer position.",
         "body": [
             "${1:df}.iloc[${2::5}, ${3::2}]$0"
         ]
@@ -18,7 +18,7 @@
     "pdfilter": {
         "scope": "python",
         "prefix": "",
-        "description": "فیلتر ردیف‌ها با یک شرط",
+        "description": "Keep rows that match a condition.",
         "body": [
             "${1:df}[${1:df}[\"${2:column}\"] ${3:>} ${4:0}]$0"
         ]
@@ -26,7 +26,7 @@
     "pdquery": {
         "scope": "python",
         "prefix": "",
-        "description": "فیلتر با عبارت query",
+        "description": "Filter rows with a Pandas query expression.",
         "body": [
             "${1:df}.query(\"${2:column > 0}\")$0"
         ]
@@ -34,7 +34,7 @@
     "pdconcat": {
         "scope": "python",
         "prefix": "",
-        "description": "چسباندن جدول‌ها با محور مشخص",
+        "description": "Combine DataFrames along a selected axis.",
         "body": [
             "pd.concat([${1:first}, ${2:second}], axis=${3:0}, ignore_index=${4:True})$0"
         ]
@@ -42,7 +42,7 @@
     "pdrename": {
         "scope": "python",
         "prefix": "",
-        "description": "تغییر نام ستون با نگاشت نام قدیم به جدید",
+        "description": "Map old column names to new names.",
         "body": [
             "${1:df}.rename(columns={\"${2:old}\": \"${3:new}\"})$0"
         ]
@@ -50,7 +50,7 @@
     "pddropcols": {
         "scope": "python",
         "prefix": "",
-        "description": "کنار گذاشتن یک یا چند ستون",
+        "description": "Drop one or more columns.",
         "body": [
             "${1:df}.drop(columns=[\"${2:column}\"])$0"
         ]
@@ -58,7 +58,7 @@
     "pdapply": {
         "scope": "python",
         "prefix": "",
-        "description": "اعمال یک تابع به مقدارهای یک ستون",
+        "description": "Apply a function to each value in a column.",
         "body": [
             "${1:df}[\"${2:column}\"].apply(lambda ${3:value}: ${4:value})$0"
         ]
@@ -66,7 +66,7 @@
     "statmean": {
         "scope": "python",
         "prefix": "",
-        "description": "میانگین و میانه با کتابخانهٔ استاندارد Python",
+        "description": "Calculate the mean and median with Python's statistics module.",
         "body": [
             "from statistics import mean, median",
             "",

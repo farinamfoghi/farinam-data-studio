@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -80,7 +81,7 @@ def update_settings(path: Path, python: Path) -> None:
         try:
             settings = json.loads(path.read_text(encoding="utf-8"))
         except json.JSONDecodeError:
-            print("Studio settings contain custom JSONC. Left unchanged; check python.analysis.autoImportCompletions.")
+            print("Studio settings use JSONC. Review python.analysis.autoImportCompletions in VS Code.")
             return
         defaults = {
             "python.analysis.autoImportCompletions": False,
@@ -93,7 +94,7 @@ def update_settings(path: Path, python: Path) -> None:
     write_json(path, settings)
 
 
-def update_snippet(source: Path, target: Path) -> None:
+def update_snippet(source: Path, target: Path, upgrades: dict[str, str]) -> None:
     if not target.exists():
         copy_if_missing(source, target)
         return
@@ -104,6 +105,16 @@ def update_snippet(source: Path, target: Path) -> None:
         return
     defaults = json.loads(source.read_text(encoding="utf-8"))
     changed = False
+    # Match the full previous snippet so upgrades preserve user edits.
+    for name, snippet in list(existing.items()):
+        encoded = json.dumps([name, snippet], ensure_ascii=False, sort_keys=True).encode("utf-8")
+        replacement = upgrades.get(hashlib.sha256(encoded).hexdigest())
+        if replacement is None or (replacement != name and replacement in existing):
+            continue
+        if replacement != name:
+            del existing[name]
+        existing[replacement] = defaults[replacement]
+        changed = True
     for name, template in defaults.items():
         current = existing.get(name)
         if (isinstance(current, dict) and current.get("prefix") and template.get("prefix") == ""
@@ -158,8 +169,9 @@ def install(root: Path, code: Path) -> Path:
     user = root / "vscode" / "User"
     update_settings(user / "settings.json", python)
     copy_if_missing(BUNDLE / "keybindings.json", user / "keybindings.json")
+    snippet_upgrades = json.loads((BUNDLE / "snippet-upgrades.json").read_text(encoding="utf-8"))
     for snippet in sorted((BUNDLE / "snippets").iterdir()):
-        update_snippet(snippet, user / "snippets" / snippet.name)
+        update_snippet(snippet, user / "snippets" / snippet.name, snippet_upgrades.get(snippet.name, {}))
 
     profile = root / "ipython" / "profile_default"
     (profile / "startup").mkdir(parents=True, exist_ok=True)
