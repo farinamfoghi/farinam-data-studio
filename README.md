@@ -1,4 +1,4 @@
-# Farinam Data Studio
+# Data Science Notebook Assist
 
 **A focused, all-in-one notebook companion for data analysis and data science in VS Code.** See the parameters, values, and call templates that fit the code at your cursor. The suggestions use the libraries in your Python environment and run locally.
 
@@ -7,7 +7,7 @@
 - **Fill in editable templates.** Insert a contextual call template and press **Tab** to move between its fields.
 - **Format and run a notebook cell.** Use **Jupyter: Format Sections, Run Cell and Select Below** from the Command Palette.
 
-[Install the VS Code extension](https://marketplace.visualstudio.com/items?itemName=farinamfoghi.data-science-notebook-assist) · [Download the full Studio installer](https://github.com/farinamfoghi/farinam-data-studio/releases/latest) · [Illustrated setup guide](docs/installation.md) · [Practice notebook](examples/first-notebook.ipynb)
+[Install from VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=farinamfoghi.data-science-notebook-assist) · [Download extension 1.3.29 for offline installation](https://github.com/farinamfoghi/data-science-notebook-assist/releases/tag/v1.3.29) · [Illustrated setup guide](docs/installation.md) · [Practice notebook](examples/first-notebook.ipynb)
 
 ## See what the extension suggests
 
@@ -31,14 +31,18 @@
 | **Seaborn**<br>See grouping and visual options such as `hue`, `size`, and `style`.<br>[![Seaborn suggestions in a VS Code notebook](docs/images/extension/seaborn.png)](docs/images/extension/seaborn.png) | **SciPy**<br>See `equal_var`, `nan_policy`, and `alternative` in a two-sample t-test.<br>[![SciPy suggestions in a VS Code notebook](docs/images/extension/scipy.png)](docs/images/extension/scipy.png) |
 | **scikit-learn**<br>Set `test_size`, `random_state`, or `stratify` when splitting data.<br>[![scikit-learn suggestions in a VS Code notebook](docs/images/extension/scikit-learn.png)](docs/images/extension/scikit-learn.png) | **Statsmodels**<br>Discover `missing` and `hasconst` inside an OLS call with a nested `add_constant`.<br>[![Statsmodels suggestions in a VS Code notebook](docs/images/extension/statsmodels.png)](docs/images/extension/statsmodels.png) |
 
-## Get started
+## Install the extension
+
+Open the Marketplace listing and click **Install**. For offline installation, download `Data-Science-Notebook-Assist-1.3.29.vsix` from the [GitHub release](https://github.com/farinamfoghi/data-science-notebook-assist/releases/tag/v1.3.29), then choose **More Actions (…) → Install from VSIX…** in the VS Code Extensions panel. Both channels provide version **1.3.29**.
+
+## Set up the full Python and Jupyter environment
 
 1. Install [VS Code Desktop](https://code.visualstudio.com/download) and [Python 3.13](https://www.python.org/downloads/). The first installation downloads Python packages and VS Code extensions.
-2. Download the versioned Studio ZIP from [Releases](https://github.com/farinamfoghi/farinam-data-studio/releases/latest) and extract the whole archive.
+2. Download the [Farinam Data Studio setup ZIP](https://github.com/farinamfoghi/data-science-notebook-assist/releases/download/v1.0.8/Farinam-Data-Studio-v1.0.8.zip) and extract the whole archive.
 3. Run **Install on Mac.command** on macOS, **Install on Windows.cmd** on Windows, or `python3 install.py` from the extracted folder on Linux.
 4. In the Studio window, open `examples/first-notebook.ipynb` and select the Studio Python environment as its kernel. Run the first code cell with **Shift+Enter**.
 
-Open Studio again using the launcher path printed by the installer. The [illustrated guide](docs/installation.md) covers the operating system commands and the first notebook run. To add the standalone extension to your existing VS Code setup, open [the Marketplace page](https://marketplace.visualstudio.com/items?itemName=farinamfoghi.data-science-notebook-assist) and click **Install**.
+Open Studio again using the launcher path printed by the installer. The [illustrated guide](docs/installation.md) covers the operating system commands and the first notebook run.
 
 ## What comes with the full Studio installer
 
@@ -46,7 +50,7 @@ Open Studio again using the launcher path printed by the installer. The [illustr
 - Inspect an executed DataFrame in **View data** with column summaries, sorting, and filtering in Data Wrangler.
 - Format and run a Python notebook cell with **Shift+Enter**. VS Code's **Insert Snippet** command also has templates for common operations.
 
-The package installs a Jupyter kernel, Python and Jupyter extensions, Ruff, Data Wrangler, a dark theme, and the Farinam Data Studio Notebook Assist extension. Its completion engine uses local analysis. Generative AI features are disabled in the default Studio settings.
+The package installs a Jupyter kernel, Python and Jupyter extensions, Ruff, Data Wrangler, a dark theme, and its bundled notebook extension. Its completion engine uses local analysis. Generative AI features are disabled in the default Studio settings.
 
 The full installer and sample notebook were tested on macOS with Python 3.13. Windows and Linux installation instructions are provided for those platforms.
 

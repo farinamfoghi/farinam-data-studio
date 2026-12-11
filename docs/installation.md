@@ -6,7 +6,7 @@ This guide takes you from the release ZIP to your first running notebook. The sc
 
 Install [VS Code Desktop](https://code.visualstudio.com/download) and [Python 3.13](https://www.python.org/downloads/) first. Keep an internet connection for the initial download of extensions and libraries.
 
-Open [the latest GitHub release](https://github.com/farinamfoghi/farinam-data-studio/releases/latest). Under **Assets**, download the versioned file named `Farinam-Data-Studio-vX.Y.Z.zip`. Extract it and open the `Farinam-Data-Studio` folder. This folder contains both installers, the `bundle` directory, and the example notebook.
+Download the [Farinam Data Studio setup ZIP](https://github.com/farinamfoghi/data-science-notebook-assist/releases/download/v1.0.8/Farinam-Data-Studio-v1.0.8.zip). Extract it and open the `Farinam-Data-Studio` folder. This folder contains both installers, the `bundle` directory, and the example notebook.
 
 ![The extracted release folder containing Install on Mac.command, Install on Windows.cmd, install.py, bundle, and examples](images/01-extracted-package.png)
 
@@ -52,7 +52,7 @@ See real examples in the [notebook suggestion gallery](../README.md#see-what-the
 2. Click **Install** in VS Code. If a publisher trust prompt appears, check that it names **Farinam Foghi** before continuing.
 3. Use a Python environment with Jedi, Pandas, and the libraries you need. Set **Python: Default Interpreter Path** to that environment's Python executable. In notebooks, select the same environment as the kernel.
 
-For an offline extension install, download the `.vsix` asset from [Releases](https://github.com/farinamfoghi/farinam-data-studio/releases/latest), then choose **More Actions (…) → Install from VSIX…** in the Extensions panel. The Studio ZIP includes the Python environment, notebook settings, snippets, and live column completion for its kernel.
+For an offline extension install, download `Data-Science-Notebook-Assist-1.3.29.vsix` from the [GitHub extension release](https://github.com/farinamfoghi/data-science-notebook-assist/releases/tag/v1.3.29), then choose **More Actions (…) → Install from VSIX…** in the Extensions panel. GitHub and the Marketplace both offer version **1.3.29**. The Studio ZIP includes the Python environment, notebook settings, snippets, and live column completion for its kernel.
 
 ## Troubleshooting
 
