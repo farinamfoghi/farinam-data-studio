@@ -2,6 +2,11 @@
 
 **A focused, all-in-one notebook companion for data analysis and data science in VS Code.** See the parameters, values, and call templates that fit the code at your cursor. The suggestions use the libraries in your Python environment and run locally.
 
+- **Find the next argument.** See the options that are still available for the call you are writing.
+- **Discover chart settings and values.** Use Plotly keywords such as `title_text` and see supported values for options such as `barmode`.
+- **Fill in editable templates.** Insert a contextual call template and press **Tab** to move between its fields.
+- **Format and run a notebook cell.** Use **Jupyter: Format Sections, Run Cell and Select Below** from the Command Palette.
+
 [Install the VS Code extension](https://marketplace.visualstudio.com/items?itemName=farinamfoghi.data-science-notebook-assist) · [Download the full Studio installer](https://github.com/farinamfoghi/farinam-data-studio/releases/latest) · [Illustrated setup guide](docs/installation.md) · [Practice notebook](examples/first-notebook.ipynb)
 
 ## See what the extension suggests
@@ -35,10 +40,8 @@
 
 Open Studio again using the launcher path printed by the installer. The [illustrated guide](docs/installation.md) covers the operating system commands and the first notebook run. To add the standalone extension to your existing VS Code setup, open [the Marketplace page](https://marketplace.visualstudio.com/items?itemName=farinamfoghi.data-science-notebook-assist) and click **Install**.
 
-## What you can do
+## What comes with the full Studio installer
 
-- Discover available methods and parameters while typing Pandas, NumPy, Plotly, Matplotlib, Seaborn, SciPy, scikit-learn, Statsmodels, and other supported APIs. The suggestions use the libraries in your Python environment.
-- See unused parameter names after a comma, available keyword values, and faint hints at the cursor. The hints disappear after the cell runs.
 - Pick a live DataFrame column in Pandas or a chart call after the data creation cell has run.
 - Inspect an executed DataFrame in **View data** with column summaries, sorting, and filtering in Data Wrangler.
 - Format and run a Python notebook cell with **Shift+Enter**. VS Code's **Insert Snippet** command also has templates for common operations.
