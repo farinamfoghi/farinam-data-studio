@@ -1,10 +1,30 @@
 # Farinam Data Studio
 
-A ready-to-use VS Code environment for learning Python and exploring data in Jupyter. It sets up a separate Studio window with a Python environment, notebook tools, and context-aware suggestions.
+**A focused, all-in-one notebook companion for data analysis and data science in VS Code.** See the parameters, values, and call templates that fit the code at your cursor. The suggestions use the libraries in your Python environment and run locally.
 
-[Install from VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=farinamfoghi.data-science-notebook-assist) · [Download the full installer](https://github.com/farinamfoghi/farinam-data-studio/releases/latest) · [Illustrated setup guide](docs/installation.md) · [Practice notebook](examples/first-notebook.ipynb)
+[Install the VS Code extension](https://marketplace.visualstudio.com/items?itemName=farinamfoghi.data-science-notebook-assist) · [Download the full Studio installer](https://github.com/farinamfoghi/farinam-data-studio/releases/latest) · [Illustrated setup guide](docs/installation.md) · [Practice notebook](examples/first-notebook.ipynb)
 
-![Farinam Data Studio showing a Python notebook with a Pandas table and a Plotly chart](docs/images/04-first-notebook.png)
+## See what the extension suggests
+
+**Pandas · Find the next argument.** After you set `by="revenue"`, the list shows remaining options such as `ascending` and `na_position`. Faint hints show a few of those options at the cursor.
+
+[![Pandas sort_values suggestions and faded hints after the by argument](docs/images/extension/pandas.png)](docs/images/extension/pandas.png)
+
+| | |
+| --- | --- |
+| **Plotly layout keywords**<br>See `title_text` and `font_size` when editing `update_layout()`.<br>[![Plotly layout keywords suggestions in a VS Code notebook](docs/images/extension/plotly.png)](docs/images/extension/plotly.png) | **Plotly values**<br>See choices such as `"group"` and `"relative"` while filling in `barmode`.<br>[![Plotly values suggestions in a VS Code notebook](docs/images/extension/plotly-values.png)](docs/images/extension/plotly-values.png) |
+
+**Editable templates · Fill in the parts you need.** Insert a contextual template, then press **Tab** to move between its fields.
+
+[![Pandas loc template with an editable column name selected](docs/images/extension/pandas-template.png)](docs/images/extension/pandas-template.png)
+
+### More libraries
+
+| | |
+| --- | --- |
+| **NumPy**<br>Choose an axis, data type, or mask for `np.mean`.<br>[![NumPy suggestions in a VS Code notebook](docs/images/extension/numpy.png)](docs/images/extension/numpy.png) | **Matplotlib**<br>Find `bins`, `density`, and other histogram options.<br>[![Matplotlib suggestions in a VS Code notebook](docs/images/extension/matplotlib.png)](docs/images/extension/matplotlib.png) |
+| **Seaborn**<br>See grouping and visual options such as `hue`, `size`, and `style`.<br>[![Seaborn suggestions in a VS Code notebook](docs/images/extension/seaborn.png)](docs/images/extension/seaborn.png) | **SciPy**<br>See `equal_var`, `nan_policy`, and `alternative` in a two-sample t-test.<br>[![SciPy suggestions in a VS Code notebook](docs/images/extension/scipy.png)](docs/images/extension/scipy.png) |
+| **scikit-learn**<br>Set `test_size`, `random_state`, or `stratify` when splitting data.<br>[![scikit-learn suggestions in a VS Code notebook](docs/images/extension/scikit-learn.png)](docs/images/extension/scikit-learn.png) | **Statsmodels**<br>Discover `missing` and `hasconst` inside an OLS call with a nested `add_constant`.<br>[![Statsmodels suggestions in a VS Code notebook](docs/images/extension/statsmodels.png)](docs/images/extension/statsmodels.png) |
 
 ## Get started
 
@@ -13,7 +33,7 @@ A ready-to-use VS Code environment for learning Python and exploring data in Jup
 3. Run **Install on Mac.command** on macOS, **Install on Windows.cmd** on Windows, or `python3 install.py` from the extracted folder on Linux.
 4. In the Studio window, open `examples/first-notebook.ipynb` and select the Studio Python environment as its kernel. Run the first code cell with **Shift+Enter**.
 
-Open Studio again using the launcher path printed by the installer. The [illustrated guide](docs/installation.md) covers the operating system commands and the first notebook run. To add the standalone extension to your existing VS Code setup, open the Marketplace link above and click **Install**.
+Open Studio again using the launcher path printed by the installer. The [illustrated guide](docs/installation.md) covers the operating system commands and the first notebook run. To add the standalone extension to your existing VS Code setup, open [the Marketplace page](https://marketplace.visualstudio.com/items?itemName=farinamfoghi.data-science-notebook-assist) and click **Install**.
 
 ## What you can do
 
