@@ -1,6 +1,6 @@
 # Install Farinam Data Studio
 
-This guide takes you from the release ZIP to your first running notebook. The screenshots show the macOS installation with Python 3.13.
+This guide takes you from the release ZIP to your first running notebook. The screenshots show the macOS installation with Python 3.13. If you already have VS Code set up, [install the standalone extension](#use-the-extension-in-an-existing-vs-code-setup).
 
 ## 1. Download and extract the release
 
@@ -46,7 +46,11 @@ The first code cell creates a small sales DataFrame. Run the next cell to draw t
 
 ## Use the extension in an existing VS Code setup
 
-Download the `.vsix` asset from [Releases](https://github.com/farinamfoghi/farinam-data-studio/releases/latest). Open **Extensions**, choose **More Actions (…)**, and select **Install from VSIX…**. Select the downloaded file. Point VS Code at a Python environment with Jedi and the libraries you use. The full Studio ZIP includes the environment, notebook settings, snippets, and live column completion for its kernel. [VS Code's extension installation guide](https://code.visualstudio.com/docs/configure/extensions/extension-marketplace#_install-from-a-vsix)
+1. Open the listing for [Data Science Notebook Assist by Farinam Foghi](https://marketplace.visualstudio.com/items?itemName=farinamfoghi.data-science-notebook-assist) and click **Install** to open it in VS Code. You can also search for `Data Science Notebook Assist` in the VS Code **Extensions** panel.
+2. Click **Install** in VS Code. If a publisher trust prompt appears, check that it names **Farinam Foghi** before continuing.
+3. Use a Python environment with Jedi, Pandas, and the libraries you need. Set **Python: Default Interpreter Path** to that environment's Python executable. In notebooks, select the same environment as the kernel.
+
+For an offline extension install, download the `.vsix` asset from [Releases](https://github.com/farinamfoghi/farinam-data-studio/releases/latest), then choose **More Actions (…) → Install from VSIX…** in the Extensions panel. The Studio ZIP includes the Python environment, notebook settings, snippets, and live column completion for its kernel.
 
 ## Troubleshooting
 

@@ -2,7 +2,7 @@
 
 A ready-to-use VS Code environment for learning Python and exploring data in Jupyter. It sets up a separate Studio window with a Python environment, notebook tools, and context-aware suggestions.
 
-[Download the full installer](https://github.com/farinamfoghi/farinam-data-studio/releases/latest) · [Illustrated setup guide](docs/installation.md) · [Practice notebook](examples/first-notebook.ipynb)
+[Install from VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=farinamfoghi.data-science-notebook-assist) · [Download the full installer](https://github.com/farinamfoghi/farinam-data-studio/releases/latest) · [Illustrated setup guide](docs/installation.md) · [Practice notebook](examples/first-notebook.ipynb)
 
 ![Farinam Data Studio showing a Python notebook with a Pandas table and a Plotly chart](docs/images/04-first-notebook.png)
 
@@ -13,7 +13,7 @@ A ready-to-use VS Code environment for learning Python and exploring data in Jup
 3. Run **Install on Mac.command** on macOS, **Install on Windows.cmd** on Windows, or `python3 install.py` from the extracted folder on Linux.
 4. In the Studio window, open `examples/first-notebook.ipynb` and select the Studio Python environment as its kernel. Run the first code cell with **Shift+Enter**.
 
-Open Studio again using the launcher path printed by the installer. The [illustrated guide](docs/installation.md) covers the operating system commands, the first notebook run, and the standalone VSIX.
+Open Studio again using the launcher path printed by the installer. The [illustrated guide](docs/installation.md) covers the operating system commands and the first notebook run. To add the standalone extension to your existing VS Code setup, open the Marketplace link above and click **Install**.
 
 ## What you can do
 
