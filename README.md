@@ -9,6 +9,24 @@
 
 [Install from VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=farinamfoghi.data-science-notebook-assist) · [Download extension 1.3.29 for offline installation](https://github.com/farinamfoghi/data-science-notebook-assist/releases/tag/v1.3.29) · [Illustrated setup guide](docs/installation.md) · [Practice notebook](examples/first-notebook.ipynb)
 
+## Quick start: the standalone extension
+
+1. In **VS Code Desktop 1.100+**, open a trusted local folder and install **Python**, **Jupyter**, and **Data Science Notebook Assist**.
+2. Create and activate a Python environment, then run `python -m pip install jedi pandas plotly ipykernel`. Use **Python: Select Interpreter** and the notebook kernel picker to select that same environment. For v1.3.29, also set **Python: Default Interpreter Path** to the absolute path of that environment’s Python executable; the completion worker reads this setting. If you change it after opening the notebook, reload the VS Code window.
+3. Run this Pandas-only setup cell:
+
+```python
+import pandas as pd
+
+orders = pd.DataFrame({"revenue": [350, 120, 280], "region": ["West", "East", "West"]})
+```
+
+In the next cell, type `orders.sort_values(by="revenue", )` and use **Trigger Suggest** with the cursor after the comma. Look for `ascending` and `na_position`. To try Plotly separately, run `import plotly.graph_objects as go` and `fig = go.Figure()` in a setup cell. In `fig.update_layout(barmode="")`, trigger suggestions between the quotes to see `group`, `stack`, `relative`, and `overlay`. To try editable templates, type `orders.loc`, choose **Python: Insert Contextual Call Template**, then use Tab to move through editable fields.
+
+**If suggestions are empty:** check folder trust and the absolute interpreter path, then run `python -m pip show jedi pandas plotly ipykernel` in the same environment. The standalone release uses your existing setup. The separate Studio installer bundles its own notebook extension, Python environment, and extras such as Data Wrangler.
+
+Worker checks verified on Linux x86-64 with Python 3.12 for v1.3.29. This is a tested configuration, not a complete OS compatibility matrix.
+
 ## See what the extension suggests
 
 **Pandas · Find the next argument.** After you set `by="revenue"`, the list shows remaining options such as `ascending` and `na_position`. Faint hints show a few of those options at the cursor.
