@@ -7,25 +7,19 @@
 - **Fill in editable templates.** Insert a contextual call template and press **Tab** to move between its fields.
 - **Format and run a notebook cell.** Use **Jupyter: Format Sections, Run Cell and Select Below** from the Command Palette.
 
-[Install from VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=farinamfoghi.data-science-notebook-assist) · [Download extension 1.3.29 for offline installation](https://github.com/farinamfoghi/data-science-notebook-assist/releases/tag/v1.3.29) · [Illustrated setup guide](docs/installation.md) · [Practice notebook](examples/first-notebook.ipynb)
+[Install from VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=farinamfoghi.data-science-notebook-assist) · [Download extension 1.3.30 for offline installation](https://github.com/farinamfoghi/data-science-notebook-assist/releases/tag/v1.3.30) · [Illustrated setup guide](docs/installation.md) · [Practice notebook](examples/first-notebook.ipynb)
 
 ## Quick start: the standalone extension
 
-1. In **VS Code Desktop 1.100+**, open a trusted local folder and install **Python**, **Jupyter**, and **Data Science Notebook Assist**.
-2. Create and activate a Python environment, then run `python -m pip install jedi pandas plotly ipykernel`. Use **Python: Select Interpreter** and the notebook kernel picker to select that same environment. For v1.3.29, also set **Python: Default Interpreter Path** to the absolute path of that environment’s Python executable; the completion worker reads this setting. If you change it after opening the notebook, reload the VS Code window.
-3. Run this Pandas-only setup cell:
+1. Install [Data Science Notebook Assist](https://marketplace.visualstudio.com/items?itemName=farinamfoghi.data-science-notebook-assist) and the Microsoft Python and Jupyter extensions in VS Code Desktop.
+2. Open a notebook in a workspace you trust. Use **Python: Select Interpreter** to choose a Python 3.10+ environment with the libraries you use. Choose that same environment from the notebook kernel picker to run cells with its packages. Suggestions follow the notebook’s local Python environment when VS Code provides it. Jedi is included with the extension.
+3. Run a cell with `import pandas as pd` and `sales = pd.DataFrame({"revenue": [2, 1]})`. In a new cell, type `sales.sort_values(by="revenue", `. Look for `ascending=` and `na_position=`.
 
-```python
-import pandas as pd
+Open **Data Science Notebook Assist: Check Python Setup** from the Command Palette if suggestions are missing. The **Data Science Notebook Assist** Output channel shows the Python path used for suggestions and any startup error. The check can also report the Python path of a running notebook kernel when Jupyter grants access. Plotly is optional for Pandas suggestions.
 
-orders = pd.DataFrame({"revenue": [350, 120, 280], "region": ["West", "East", "West"]})
-```
+The standalone extension uses your Python environment and includes the static analysis engine. [Farinam Data Studio](https://github.com/farinamfoghi/data-science-notebook-assist#set-up-the-full-python-and-jupyter-environment) is a separate installer that also sets up the Python environment, notebook kernel, and Studio profile.
 
-In the next cell, type `orders.sort_values(by="revenue", )` and use **Trigger Suggest** with the cursor after the comma. Look for `ascending` and `na_position`. To try Plotly separately, run `import plotly.graph_objects as go` and `fig = go.Figure()` in a setup cell. In `fig.update_layout(barmode="")`, trigger suggestions between the quotes to see `group`, `stack`, `relative`, and `overlay`. To try editable templates, type `orders.loc`, choose **Python: Insert Contextual Call Template**, then use Tab to move through editable fields.
-
-**If suggestions are empty:** check folder trust and the absolute interpreter path, then run `python -m pip show jedi pandas plotly ipykernel` in the same environment. The standalone release uses your existing setup. The separate Studio installer bundles its own notebook extension, Python environment, and extras such as Data Wrangler.
-
-Worker checks verified on Linux x86-64 with Python 3.12 for v1.3.29. This is a tested configuration, not a complete OS compatibility matrix.
+To try Plotly separately, run `import plotly.graph_objects as go` and `fig = go.Figure()` in a setup cell. Trigger suggestions between the quotes in `fig.update_layout(barmode="")` to see the available values. To try editable templates, type `sales.loc`, run **Python: Insert Contextual Call Template**, and use Tab to move through the fields.
 
 ## See what the extension suggests
 
@@ -51,7 +45,7 @@ Worker checks verified on Linux x86-64 with Python 3.12 for v1.3.29. This is a t
 
 ## Install the extension
 
-Open the Marketplace listing and click **Install**. For offline installation, download `Data-Science-Notebook-Assist-1.3.29.vsix` from the [GitHub release](https://github.com/farinamfoghi/data-science-notebook-assist/releases/tag/v1.3.29), then choose **More Actions (…) → Install from VSIX…** in the VS Code Extensions panel. Both channels provide version **1.3.29**.
+Open the Marketplace listing and click **Install**. For offline installation, download `Data-Science-Notebook-Assist-1.3.30.vsix` from the [GitHub release](https://github.com/farinamfoghi/data-science-notebook-assist/releases/tag/v1.3.30), then choose **More Actions (…) → Install from VSIX…** in the VS Code Extensions panel. Both channels provide version **1.3.30**.
 
 ## Set up the full Python and Jupyter environment
 
